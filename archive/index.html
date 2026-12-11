@@ -4,22 +4,70 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>往期电影资讯日报归档</title>
+<script>
+(function() {
+  var mode = 'auto';
+  try { mode = localStorage.getItem('movie-theme-mode') || 'auto'; } catch (e) {}
+  if (['light', 'dark', 'auto'].indexOf(mode) < 0) mode = 'auto';
+  var hour = new Date().getHours();
+  document.documentElement.dataset.themeMode = mode;
+  document.documentElement.dataset.theme = mode === 'auto' ? ((hour >= 7 && hour < 19) ? 'light' : 'dark') : mode;
+})();
+</script>
 <style>
-  body { margin: 0; background: #0c0d11; color: #eef0f6; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; }
+  :root, :root[data-theme="dark"] { --bg: #0c0d11; --surface: #151821; --border: rgba(255,255,255,0.08); --gold: #e5b95c; --gold-dim: rgba(229,185,92,0.16); --text: #eef0f6; --muted: #9aa3b5; --link: #a5d8ff; color-scheme: dark; }
+  :root[data-theme="light"] { --bg: #f6f3ec; --surface: #ffffff; --border: rgba(60,50,20,0.14); --gold: #96690f; --gold-dim: rgba(150,105,15,0.12); --text: #1d2129; --muted: #5c6470; --link: #1864ab; color-scheme: light; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; transition: background-color .25s, color .25s; }
   .wrap { max-width: 720px; margin: 0 auto; padding: 36px 20px; }
-  h1 { color: #e5b95c; font-size: 24px; margin-bottom: 16px; }
-  a { color: #a5d8ff; text-decoration: none; }
+  .top { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+  h1 { color: var(--gold); font-size: 24px; margin-bottom: 16px; }
+  a { color: var(--link); text-decoration: none; }
   a:hover { text-decoration: underline; }
   ul { list-style: none; padding: 0; display: grid; gap: 10px; }
-  li { background: #151821; border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 12px 16px; }
-  .back { display: inline-block; margin-bottom: 18px; font-size: 14px; color: #e5b95c; }
+  li { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; }
+  .back { display: inline-block; margin-bottom: 18px; font-size: 14px; color: var(--gold); }
+  .theme-switch { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--border); border-radius: 99px; background: var(--surface); }
+  .theme-btn { border: 0; background: transparent; color: var(--muted); padding: 5px 12px; border-radius: 99px; cursor: pointer; font-size: 12px; }
+  .theme-btn.active { background: var(--gold-dim); color: var(--gold); font-weight: 700; }
 </style>
 </head>
 <body>
   <div class="wrap">
-    <a class="back" href="../">← 返回今日日报</a>
+    <div class="top">
+      <a class="back" href="../">← 返回今日日报</a>
+      <div class="theme-switch" role="group" aria-label="主题模式">
+        <button class="theme-btn" type="button" data-theme-mode="light" aria-pressed="false">☀ 日间</button>
+        <button class="theme-btn" type="button" data-theme-mode="dark" aria-pressed="false">☾ 夜间</button>
+        <button class="theme-btn" type="button" data-theme-mode="auto" aria-pressed="false" title="07:00-19:00 日间，其余时间夜间">◐ 自动</button>
+      </div>
+    </div>
     <h1>📚 往期电影资讯日报归档</h1>
     <ul><li><a href="./2026-12-11.html">2026-12-11 电影资讯日报</a></li></ul>
   </div>
+<script>
+(function() {
+  var btns = document.querySelectorAll('.theme-btn');
+  function apply(mode) {
+    var hour = new Date().getHours();
+    document.documentElement.dataset.themeMode = mode;
+    document.documentElement.dataset.theme = mode === 'auto' ? ((hour >= 7 && hour < 19) ? 'light' : 'dark') : mode;
+    btns.forEach(function(b) {
+      var on = b.dataset.themeMode === mode;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  var mode = document.documentElement.dataset.themeMode || 'auto';
+  apply(mode);
+  btns.forEach(function(b) {
+    b.addEventListener('click', function() {
+      mode = b.dataset.themeMode;
+      try { localStorage.setItem('movie-theme-mode', mode); } catch (e) {}
+      apply(mode);
+    });
+  });
+  setInterval(function() { if (mode === 'auto') apply('auto'); }, 60000);
+})();
+</script>
 </body>
 </html>

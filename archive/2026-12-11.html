@@ -4,8 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>电影资讯日报 · 2026-12-11</title>
+<script>
+(function() {
+  var mode = 'auto';
+  try { mode = localStorage.getItem('movie-theme-mode') || 'auto'; } catch (e) {}
+  if (['light', 'dark', 'auto'].indexOf(mode) < 0) mode = 'auto';
+  var hour = new Date().getHours();
+  var theme = mode === 'auto' ? ((hour >= 7 && hour < 19) ? 'light' : 'dark') : mode;
+  document.documentElement.dataset.themeMode = mode;
+  document.documentElement.dataset.theme = theme;
+})();
+</script>
 <style>
-  :root {
+  :root, :root[data-theme="dark"] {
     --bg: #0c0d11;
     --surface: #151821;
     --surface-2: #1c202c;
@@ -18,6 +29,34 @@
     --orange: #ffa94d;
     --green: #51cf66;
     --blue: #74c0fc;
+    --hero-bg: linear-gradient(135deg, rgba(229,185,92,0.12), rgba(21,24,33,0.95));
+    --summary: #dbe1ee;
+    --link: #a5d8ff;
+    --notice-ok: #b2f2bb;
+    --notice-warn: #ffd8a8;
+    --bar-bg: rgba(255,255,255,0.07);
+    color-scheme: dark;
+  }
+  :root[data-theme="light"] {
+    --bg: #f6f3ec;
+    --surface: #ffffff;
+    --surface-2: #f0ead9;
+    --border: rgba(60,50,20,0.14);
+    --gold: #96690f;
+    --gold-dim: rgba(150,105,15,0.12);
+    --text: #1d2129;
+    --muted: #5c6470;
+    --red: #d64545;
+    --orange: #d96f0e;
+    --green: #2f9e44;
+    --blue: #1971c2;
+    --hero-bg: linear-gradient(135deg, rgba(229,185,92,0.28), rgba(255,255,255,0.96));
+    --summary: #333a45;
+    --link: #1864ab;
+    --notice-ok: #1e6b34;
+    --notice-warn: #8a4d08;
+    --bar-bg: rgba(60,50,20,0.10);
+    color-scheme: light;
   }
   * { box-sizing: border-box; }
   body {
@@ -30,7 +69,7 @@
   .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 18px 60px; }
   header.hero {
     border: 1px solid var(--border);
-    background: linear-gradient(135deg, rgba(229,185,92,0.12), rgba(21,24,33,0.95));
+    background: var(--hero-bg);
     border-radius: 16px;
     padding: 24px 26px;
     margin-bottom: 20px;
@@ -40,8 +79,8 @@
   .hero-stats { display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); font-size: 13px; }
   .hero-stats b { color: var(--text); }
   .notice { padding: 10px 14px; border-radius: 10px; font-size: 13px; margin-bottom: 18px; border: 1px solid var(--border); }
-  .notice.ok { background: rgba(81,207,102,0.08); color: #b2f2bb; }
-  .notice.warn { background: rgba(255,169,77,0.1); color: #ffd8a8; }
+  .notice.ok { background: rgba(81,207,102,0.10); color: var(--notice-ok); }
+  .notice.warn { background: rgba(255,169,77,0.12); color: var(--notice-warn); }
   .grid-top { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 16px; margin-bottom: 22px; }
   @media (max-width: 820px) { .grid-top { grid-template-columns: 1fr; } }
   .panel {
@@ -56,9 +95,9 @@
   .bo-head { display: flex; align-items: baseline; gap: 8px; font-size: 13px; }
   .bo-rank { color: var(--gold); font-weight: 700; min-width: 24px; }
   .bo-name { font-weight: 600; flex: 1; }
-  .bo-val { font-weight: 700; color: #fff; }
+  .bo-val { font-weight: 700; color: var(--text); }
   .bo-val small { color: var(--muted); font-weight: 400; margin-left: 6px; }
-  .bo-bar-bg { height: 6px; background: rgba(255,255,255,0.07); border-radius: 99px; margin: 4px 0; overflow: hidden; }
+  .bo-bar-bg { height: 6px; background: var(--bar-bg); border-radius: 99px; margin: 4px 0; overflow: hidden; }
   .bo-bar-fill { height: 100%; background: linear-gradient(90deg, var(--gold), #f59f00); border-radius: 99px; }
   .bo-sub { font-size: 11px; color: var(--muted); }
   .db-list { display: grid; gap: 8px; }
@@ -96,124 +135,137 @@
   .badge.merge { background: var(--gold-dim); color: var(--gold); }
   .card-title { margin: 0 0 4px; font-size: 18px; line-height: 1.4; }
   .orig-title { font-size: 12px; color: var(--muted); font-style: italic; margin-bottom: 8px; }
-  .card-summary { margin: 6px 0 10px; font-size: 14px; color: #dbe1ee; }
+  .card-summary { margin: 6px 0 10px; font-size: 14px; color: var(--summary); }
   .card-points { margin: 0 0 10px; padding-left: 18px; font-size: 13px; color: var(--muted); }
   .card-points li { margin-bottom: 4px; }
   .timeline { font-size: 12px; color: var(--gold); margin-bottom: 8px; }
   .timeline span { margin-right: 10px; }
   .sources-drawer summary { cursor: pointer; font-size: 12px; color: var(--gold); user-select: none; }
   .sources-drawer ul { margin: 8px 0 0; padding-left: 16px; font-size: 12px; color: var(--muted); }
-  .sources-drawer a { color: #a5d8ff; text-decoration: none; }
+  .sources-drawer a { color: var(--link); text-decoration: none; }
   .sources-drawer a:hover { text-decoration: underline; }
   .src-tag { color: var(--text); font-weight: 600; margin-right: 4px; }
   .hidden { display: none !important; }
+  .hero-top { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+  .theme-switch { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--border); border-radius: 99px; background: var(--surface); }
+  .theme-btn { border: 0; background: transparent; color: var(--muted); padding: 5px 12px; border-radius: 99px; cursor: pointer; font-size: 12px; transition: .15s; }
+  .theme-btn:hover { color: var(--text); }
+  .theme-btn.active { background: var(--gold-dim); color: var(--gold); font-weight: 700; }
+  body, .panel, .story-card, header.hero { transition: background-color .25s, color .25s, border-color .25s; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="hero">
-    <div class="hero-kicker">Movie News Daily · AI Curated Edition</div>
+    <div class="hero-top">
+      <div class="hero-kicker">Movie News Daily · AI Curated Edition</div>
+      <div class="theme-switch" role="group" aria-label="主题模式">
+        <button class="theme-btn" type="button" data-theme-mode="light" aria-pressed="false">☀ 日间</button>
+        <button class="theme-btn" type="button" data-theme-mode="dark" aria-pressed="false">☾ 夜间</button>
+        <button class="theme-btn" type="button" data-theme-mode="auto" aria-pressed="false" title="07:00-19:00 日间，其余时间夜间">◐ 自动</button>
+      </div>
+    </div>
     <h1>🎬 电影资讯日报 · 2026-12-11</h1>
     <div class="hero-stats">
-      <span>生成时间：<b>2026-12-11T16:26:22+08:00</b></span>
+      <span>生成时间：<b>2026-12-11T19:50:41+08:00</b></span>
       <span>精选事件：<b>11</b> 条</span>
       <span>合并多源报道：<b>12</b> 篇</span>
-      <span>今日累计扫描：<b>174</b> 条</span>
-          <a href="./archive/" style="color:#e5b95c;text-decoration:none;margin-left:auto;">📚 往期归档 →</a>
+      <span>今日累计扫描：<b>191</b> 条</span>
+          <a href="./archive/" style="color:var(--gold);text-decoration:none;margin-left:auto;">📚 往期归档 →</a>
     </div>
   </header>
 
-  <div class="notice warn">⚠️ 部分信息源降级或冷却中：1905电影网快讯 (HTTP 403 from https://www.1905.com/list-p-catid-220.html)</div>
+  <div class="notice warn">⚠️ 部分信息源降级或冷却中：1905电影网快讯 (Source cn_1905 in cooldown: HTTP 403: Forbidden (cooldown ~119m remaining))</div>
 
   <section class="grid-top">
     <div class="panel">
-      <h2>📊 猫眼实时票房大盘 <small>大盘 1384.5万 · 场次 33.0万</small></h2>
+      <h2>📊 猫眼实时票房大盘 <small>大盘 2008.2万 · 场次 33.0万</small></h2>
       
             <div class="bo-row">
               <div class="bo-head">
                 <span class="bo-rank">#1</span>
                 <span class="bo-name">《王俊凯“当·潮汐漫溢”演唱会》</span>
-                <span class="bo-val">525.87万 <small>累计 1268.3万</small></span>
+                <span class="bo-val">568.84万 <small>累计 1311.3万</small></span>
               </div>
               <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:100%"></div></div>
-              <div class="bo-sub">票房占比 37.9% · 排片 3.6% · 点映</div>
+              <div class="bo-sub">票房占比 28.3% · 排片 3.6% · 点映</div>
             </div>
             
             <div class="bo-row">
               <div class="bo-head">
                 <span class="bo-rank">#2</span>
                 <span class="bo-name">《悲惨世界》</span>
-                <span class="bo-val">228.78万 <small>累计 1824.6万</small></span>
+                <span class="bo-val">360.04万 <small>累计 1955.9万</small></span>
               </div>
-              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:43%"></div></div>
-              <div class="bo-sub">票房占比 16.5% · 排片 9.0% · 上映8天</div>
+              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:63%"></div></div>
+              <div class="bo-sub">票房占比 17.9% · 排片 9.0% · 上映8天</div>
             </div>
             
             <div class="bo-row">
               <div class="bo-head">
                 <span class="bo-rank">#3</span>
                 <span class="bo-name">《神探之痕迹》</span>
-                <span class="bo-val">109.69万 <small>累计 8.05亿</small></span>
+                <span class="bo-val">179.49万 <small>累计 8.06亿</small></span>
               </div>
-              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:20%"></div></div>
-              <div class="bo-sub">票房占比 7.9% · 排片 10.3% · 上映72天</div>
+              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:31%"></div></div>
+              <div class="bo-sub">票房占比 8.9% · 排片 10.2% · 上映72天</div>
             </div>
             
             <div class="bo-row">
               <div class="bo-head">
                 <span class="bo-rank">#4</span>
                 <span class="bo-name">《泥面人》</span>
-                <span class="bo-val">75.92万 <small>累计 5470.5万</small></span>
+                <span class="bo-val">136.72万 <small>累计 5531.3万</small></span>
               </div>
-              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:14%"></div></div>
-              <div class="bo-sub">票房占比 5.4% · 排片 11.7% · 上映15天</div>
+              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:24%"></div></div>
+              <div class="bo-sub">票房占比 6.8% · 排片 11.7% · 上映15天</div>
             </div>
             
             <div class="bo-row">
               <div class="bo-head">
                 <span class="bo-rank">#5</span>
-                <span class="bo-name">《饥饿游戏：收获日出》</span>
-                <span class="bo-val">40.82万 <small>累计 8420.3万</small></span>
+                <span class="bo-name">《红衣新娘》</span>
+                <span class="bo-val">82.98万 <small>累计 802.6万</small></span>
               </div>
-              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:7%"></div></div>
-              <div class="bo-sub">票房占比 2.9% · 排片 6.1% · 上映22天</div>
+              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:14%"></div></div>
+              <div class="bo-sub">票房占比 4.1% · 排片 0.2% · 上映5天</div>
             </div>
             
             <div class="bo-row">
               <div class="bo-head">
                 <span class="bo-rank">#6</span>
                 <span class="bo-name">《生化危机：爆发夜》</span>
-                <span class="bo-val">40.62万 <small>累计 5.83亿</small></span>
+                <span class="bo-val">74.22万 <small>累计 5.83亿</small></span>
               </div>
-              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:7%"></div></div>
-              <div class="bo-sub">票房占比 2.9% · 排片 8.0% · 上映68天</div>
+              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:13%"></div></div>
+              <div class="bo-sub">票房占比 3.6% · 排片 7.9% · 上映68天</div>
             </div>
             
             <div class="bo-row">
               <div class="bo-head">
                 <span class="bo-rank">#7</span>
-                <span class="bo-name">《魔法秘境》</span>
-                <span class="bo-val">36.77万 <small>累计 4149.7万</small></span>
+                <span class="bo-name">《饥饿游戏：收获日出》</span>
+                <span class="bo-val">71.99万 <small>累计 8451.5万</small></span>
               </div>
-              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:6%"></div></div>
-              <div class="bo-sub">票房占比 2.6% · 排片 6.0% · 上映15天</div>
+              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:12%"></div></div>
+              <div class="bo-sub">票房占比 3.5% · 排片 6.1% · 上映22天</div>
             </div>
             
             <div class="bo-row">
               <div class="bo-head">
                 <span class="bo-rank">#8</span>
-                <span class="bo-name">《红衣新娘》</span>
-                <span class="bo-val">36.28万 <small>累计 755.9万</small></span>
+                <span class="bo-name">《魔法秘境》</span>
+                <span class="bo-val">66.71万 <small>累计 4179.7万</small></span>
               </div>
-              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:6%"></div></div>
-              <div class="bo-sub">票房占比 2.6% · 排片 0.2% · 上映5天</div>
+              <div class="bo-bar-bg"><div class="bo-bar-fill" style="width:11%"></div></div>
+              <div class="bo-sub">票房占比 3.3% · 排片 6.0% · 上映15天</div>
             </div>
             
     </div>
     <div class="panel">
       <h2>⭐ 豆瓣口碑焦点 <small>m.douban.com 移动端接口直采</small></h2>
       <div class="db-list">
-        <div class="db-chip"><span class="db-title">《一切如你所见》</span><span class="db-score">★ 8.5</span></div><div class="db-chip"><span class="db-title">《峡湾》</span><span class="db-score">★ 8.0</span></div><div class="db-chip"><span class="db-title">《故土》</span><span class="db-score">★ 7.6</span></div><div class="db-chip"><span class="db-title">《童话继姐妹》</span><span class="db-score">★ 7.7</span></div><div class="db-chip"><span class="db-title">《多萝西》</span><span class="db-score">★ 8.0</span></div><div class="db-chip"><span class="db-title">《编个丈夫》</span><span class="db-score">★ 7.4</span></div>
+        <div class="db-chip"><span class="db-title">《一切如你所见》</span><span class="db-score">★ 8.5</span></div><div class="db-chip"><span class="db-title">《附带伤亡》</span><span class="db-score">★ 8.5</span></div><div class="db-chip"><span class="db-title">《峡湾》</span><span class="db-score">★ 8.0</span></div><div class="db-chip"><span class="db-title">《古宅老友记：巴顿庄园鬼上身》</span><span class="db-score">★ 8.7</span></div><div class="db-chip"><span class="db-title">《泥面人》</span><span class="db-score">★ 7.6</span></div><div class="db-chip"><span class="db-title">《故土》</span><span class="db-score">★ 7.6</span></div>
       </div>
     </div>
   </section>
@@ -424,6 +476,32 @@
 </div>
 <script>
 (function() {
+  const themeBtns = document.querySelectorAll('.theme-btn');
+  function resolveTheme(mode) {
+    if (mode !== 'auto') return mode;
+    const hour = new Date().getHours();
+    return (hour >= 7 && hour < 19) ? 'light' : 'dark';
+  }
+  function applyTheme(mode) {
+    document.documentElement.dataset.themeMode = mode;
+    document.documentElement.dataset.theme = resolveTheme(mode);
+    themeBtns.forEach(b => {
+      const on = b.dataset.themeMode === mode;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  let themeMode = document.documentElement.dataset.themeMode || 'auto';
+  applyTheme(themeMode);
+  themeBtns.forEach(b => {
+    b.addEventListener('click', () => {
+      themeMode = b.dataset.themeMode;
+      try { localStorage.setItem('movie-theme-mode', themeMode); } catch (e) {}
+      applyTheme(themeMode);
+    });
+  });
+  setInterval(() => { if (themeMode === 'auto') applyTheme('auto'); }, 60000);
+
   const btns = document.querySelectorAll('.filter-btn');
   const cards = document.querySelectorAll('.story-card');
   const search = document.getElementById('searchInput');
