@@ -268,8 +268,19 @@ def render_html_digest(payload: Dict[str, Any]) -> str:
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>电影资讯日报 · {_esc(date_str)}</title>
+<script>
+(function() {{
+  var mode = 'auto';
+  try {{ mode = localStorage.getItem('movie-theme-mode') || 'auto'; }} catch (e) {{}}
+  if (['light', 'dark', 'auto'].indexOf(mode) < 0) mode = 'auto';
+  var hour = new Date().getHours();
+  var theme = mode === 'auto' ? ((hour >= 7 && hour < 19) ? 'light' : 'dark') : mode;
+  document.documentElement.dataset.themeMode = mode;
+  document.documentElement.dataset.theme = theme;
+}})();
+</script>
 <style>
-  :root {{
+  :root, :root[data-theme="dark"] {{
     --bg: #0c0d11;
     --surface: #151821;
     --surface-2: #1c202c;
@@ -282,6 +293,34 @@ def render_html_digest(payload: Dict[str, Any]) -> str:
     --orange: #ffa94d;
     --green: #51cf66;
     --blue: #74c0fc;
+    --hero-bg: linear-gradient(135deg, rgba(229,185,92,0.12), rgba(21,24,33,0.95));
+    --summary: #dbe1ee;
+    --link: #a5d8ff;
+    --notice-ok: #b2f2bb;
+    --notice-warn: #ffd8a8;
+    --bar-bg: rgba(255,255,255,0.07);
+    color-scheme: dark;
+  }}
+  :root[data-theme="light"] {{
+    --bg: #f6f3ec;
+    --surface: #ffffff;
+    --surface-2: #f0ead9;
+    --border: rgba(60,50,20,0.14);
+    --gold: #96690f;
+    --gold-dim: rgba(150,105,15,0.12);
+    --text: #1d2129;
+    --muted: #5c6470;
+    --red: #d64545;
+    --orange: #d96f0e;
+    --green: #2f9e44;
+    --blue: #1971c2;
+    --hero-bg: linear-gradient(135deg, rgba(229,185,92,0.28), rgba(255,255,255,0.96));
+    --summary: #333a45;
+    --link: #1864ab;
+    --notice-ok: #1e6b34;
+    --notice-warn: #8a4d08;
+    --bar-bg: rgba(60,50,20,0.10);
+    color-scheme: light;
   }}
   * {{ box-sizing: border-box; }}
   body {{
@@ -294,7 +333,7 @@ def render_html_digest(payload: Dict[str, Any]) -> str:
   .wrap {{ max-width: 1120px; margin: 0 auto; padding: 24px 18px 60px; }}
   header.hero {{
     border: 1px solid var(--border);
-    background: linear-gradient(135deg, rgba(229,185,92,0.12), rgba(21,24,33,0.95));
+    background: var(--hero-bg);
     border-radius: 16px;
     padding: 24px 26px;
     margin-bottom: 20px;
@@ -304,8 +343,8 @@ def render_html_digest(payload: Dict[str, Any]) -> str:
   .hero-stats {{ display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); font-size: 13px; }}
   .hero-stats b {{ color: var(--text); }}
   .notice {{ padding: 10px 14px; border-radius: 10px; font-size: 13px; margin-bottom: 18px; border: 1px solid var(--border); }}
-  .notice.ok {{ background: rgba(81,207,102,0.08); color: #b2f2bb; }}
-  .notice.warn {{ background: rgba(255,169,77,0.1); color: #ffd8a8; }}
+  .notice.ok {{ background: rgba(81,207,102,0.10); color: var(--notice-ok); }}
+  .notice.warn {{ background: rgba(255,169,77,0.12); color: var(--notice-warn); }}
   .grid-top {{ display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 16px; margin-bottom: 22px; }}
   @media (max-width: 820px) {{ .grid-top {{ grid-template-columns: 1fr; }} }}
   .panel {{
@@ -320,9 +359,9 @@ def render_html_digest(payload: Dict[str, Any]) -> str:
   .bo-head {{ display: flex; align-items: baseline; gap: 8px; font-size: 13px; }}
   .bo-rank {{ color: var(--gold); font-weight: 700; min-width: 24px; }}
   .bo-name {{ font-weight: 600; flex: 1; }}
-  .bo-val {{ font-weight: 700; color: #fff; }}
+  .bo-val {{ font-weight: 700; color: var(--text); }}
   .bo-val small {{ color: var(--muted); font-weight: 400; margin-left: 6px; }}
-  .bo-bar-bg {{ height: 6px; background: rgba(255,255,255,0.07); border-radius: 99px; margin: 4px 0; overflow: hidden; }}
+  .bo-bar-bg {{ height: 6px; background: var(--bar-bg); border-radius: 99px; margin: 4px 0; overflow: hidden; }}
   .bo-bar-fill {{ height: 100%; background: linear-gradient(90deg, var(--gold), #f59f00); border-radius: 99px; }}
   .bo-sub {{ font-size: 11px; color: var(--muted); }}
   .db-list {{ display: grid; gap: 8px; }}
@@ -360,23 +399,36 @@ def render_html_digest(payload: Dict[str, Any]) -> str:
   .badge.merge {{ background: var(--gold-dim); color: var(--gold); }}
   .card-title {{ margin: 0 0 4px; font-size: 18px; line-height: 1.4; }}
   .orig-title {{ font-size: 12px; color: var(--muted); font-style: italic; margin-bottom: 8px; }}
-  .card-summary {{ margin: 6px 0 10px; font-size: 14px; color: #dbe1ee; }}
+  .card-summary {{ margin: 6px 0 10px; font-size: 14px; color: var(--summary); }}
   .card-points {{ margin: 0 0 10px; padding-left: 18px; font-size: 13px; color: var(--muted); }}
   .card-points li {{ margin-bottom: 4px; }}
   .timeline {{ font-size: 12px; color: var(--gold); margin-bottom: 8px; }}
   .timeline span {{ margin-right: 10px; }}
   .sources-drawer summary {{ cursor: pointer; font-size: 12px; color: var(--gold); user-select: none; }}
   .sources-drawer ul {{ margin: 8px 0 0; padding-left: 16px; font-size: 12px; color: var(--muted); }}
-  .sources-drawer a {{ color: #a5d8ff; text-decoration: none; }}
+  .sources-drawer a {{ color: var(--link); text-decoration: none; }}
   .sources-drawer a:hover {{ text-decoration: underline; }}
   .src-tag {{ color: var(--text); font-weight: 600; margin-right: 4px; }}
   .hidden {{ display: none !important; }}
+  .hero-top {{ display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }}
+  .theme-switch {{ display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--border); border-radius: 99px; background: var(--surface); }}
+  .theme-btn {{ border: 0; background: transparent; color: var(--muted); padding: 5px 12px; border-radius: 99px; cursor: pointer; font-size: 12px; transition: .15s; }}
+  .theme-btn:hover {{ color: var(--text); }}
+  .theme-btn.active {{ background: var(--gold-dim); color: var(--gold); font-weight: 700; }}
+  body, .panel, .story-card, header.hero {{ transition: background-color .25s, color .25s, border-color .25s; }}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="hero">
-    <div class="hero-kicker">Movie News Daily · AI Curated Edition</div>
+    <div class="hero-top">
+      <div class="hero-kicker">Movie News Daily · AI Curated Edition</div>
+      <div class="theme-switch" role="group" aria-label="主题模式">
+        <button class="theme-btn" type="button" data-theme-mode="light" aria-pressed="false">☀ 日间</button>
+        <button class="theme-btn" type="button" data-theme-mode="dark" aria-pressed="false">☾ 夜间</button>
+        <button class="theme-btn" type="button" data-theme-mode="auto" aria-pressed="false" title="07:00-19:00 日间，其余时间夜间">◐ 自动</button>
+      </div>
+    </div>
     <h1>🎬 电影资讯日报 · {_esc(date_str)}</h1>
     <div class="hero-stats">
       <span>生成时间：<b>{_esc(gen_at)}</b></span>
@@ -420,6 +472,32 @@ def render_html_digest(payload: Dict[str, Any]) -> str:
 </div>
 <script>
 (function() {{
+  const themeBtns = document.querySelectorAll('.theme-btn');
+  function resolveTheme(mode) {{
+    if (mode !== 'auto') return mode;
+    const hour = new Date().getHours();
+    return (hour >= 7 && hour < 19) ? 'light' : 'dark';
+  }}
+  function applyTheme(mode) {{
+    document.documentElement.dataset.themeMode = mode;
+    document.documentElement.dataset.theme = resolveTheme(mode);
+    themeBtns.forEach(b => {{
+      const on = b.dataset.themeMode === mode;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }});
+  }}
+  let themeMode = document.documentElement.dataset.themeMode || 'auto';
+  applyTheme(themeMode);
+  themeBtns.forEach(b => {{
+    b.addEventListener('click', () => {{
+      themeMode = b.dataset.themeMode;
+      try {{ localStorage.setItem('movie-theme-mode', themeMode); }} catch (e) {{}}
+      applyTheme(themeMode);
+    }});
+  }});
+  setInterval(() => {{ if (themeMode === 'auto') applyTheme('auto'); }}, 60000);
+
   const btns = document.querySelectorAll('.filter-btn');
   const cards = document.querySelectorAll('.story-card');
   const search = document.getElementById('searchInput');
