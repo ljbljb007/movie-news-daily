@@ -44,12 +44,12 @@ def chat_json(system_prompt: str, user_prompt: str, timeout: int = 60) -> Dict[s
         )
             try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
+                body = json.loads(resp.read().decode("utf-8"))
             break
-                except urllib.error.HTTPError as e:
-                    if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
-                        raise
-                    time.sleep(5 * (2 ** attempt))
+            except urllib.error.HTTPError as e:
+                  if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
+                    raise
+                time.sleep(5 * (2 ** attempt))
     content = body["choices"][0]["message"]["content"]
     return json.loads(content)
 
