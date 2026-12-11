@@ -15,8 +15,8 @@ def is_llm_configured() -> bool:
 
 
 def chat_json(system_prompt: str, user_prompt: str, timeout: int = 60) -> Dict[str, Any]:
-    api_key = os.environ.get("MOVIE_LLM_API_KEY") or os.environ.get("OPENAI_API_KEY") or ""
-    if not api_key:
+    key = os.environ.get("MOVIE_LLM_API_KEY") or os.environ.get("OPENAI_API_KEY") or ""
+    if not key:
         raise RuntimeError("MOVIE_LLM_API_KEY / OPENAI_API_KEY is not set.")
     base_url = (os.environ.get("MOVIE_LLM_BASE_URL") or os.environ.get("OPENAI_BASE_URL") or "https://api.openai.com/v1").rstrip("/")
     model = os.environ.get("MOVIE_LLM_MODEL") or "gpt-4o-mini"
@@ -38,18 +38,18 @@ def chat_json(system_prompt: str, user_prompt: str, timeout: int = 60) -> Dict[s
             data=data,
             headers={
                 "Content-Type": "application/json",
-                "Authorization": f"Bearer {api_key}",
+                "Authorization": f"Bearer {key}",
             },
             method="POST",
         )
-            try:
+        try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
-           break
-         except urllib.error.HTTPError as e:
-                  if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
-                    raise
-                time.sleep(5 * (2 ** attempt))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
+                raise
+            time.sleep(5 * (2 ** attempt))
     content = body["choices"][0]["message"]["content"]
     return json.loads(content)
 
@@ -69,7 +69,7 @@ def llm_triage(pending_items: List[Dict[str, Any]]) -> Dict[str, List[str]]:
     ]
     sys_p = (
         "你是资深电影行业主编。从候选资讯中筛选真正有干货的内容（重要新片定档/撤档、权威票房异动、电影节奖项、"
-        "主流片厂/流媒体战略合作与重磅选角、高含金量影评/开分），剔除水文、八卦、重复列表、无实质信息热搜词。\n"
+        "主流片厂/流媒体战略合作与重磅选角、高含金量影评/开分），剔除水文、八卦、重复列表、无实质信息热搜词。"
         '返回严格 JSON：{"approve_ids": [...], "reject_ids": [...]}'
     )
     return chat_json(sys_p, json.dumps(compact, ensure_ascii=False))
@@ -81,7 +81,7 @@ def llm_curate(articles: List[Dict[str, Any]], existing_clusters: List[Dict[str,
         for c in existing_clusters
     ]
     sys_p = (
-        "你是电影资讯日报资深编辑。请对提供的文章全文进行中文精编，并将同一事件（含中英文跨源、以及与今日已有事件）合并。\n"
+        "你是电影资讯日报资深编辑。请对提供的文章全文进行中文精编，并将同一事件（含中英文跨源、以及与今日已有事件）合并。"
         "返回严格 JSON：{\"clusters\": [{\"merge_into_cluster_id\": \"\"或已有cluster_id, "
         "\"source_item_ids\": [\"...\"], \"category\": \"industry|boxoffice|release|awards|review|signal|news\", "
         "\"importance\": \"S|A|B|C|D\", \"title_zh\": \"中文标题\", \"title_orig\": \"英文原标题或空\", "
