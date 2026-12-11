@@ -17,16 +17,6 @@
 - **双格式电影日报输出**：
   - 一键生成对话友好的 **Markdown 日报** 与暗金影院风格的 **交互式 HTML 日报**（含分类筛选、搜索、票房柱状图与折叠多源出处）。
 
-## 安装方法
-
-### 1. 手机版 WorkBuddy
-将整个 `电影资讯聚合助手` 文件夹打包为 `.zip`，在 WorkBuddy「技能（Skill）」管理页导入启用即可。
-
-### 2. Mac / 桌面端
-软链或复制到 `~/.agents/skills/movie-news-aggregator`：
-```bash
-ln -s "/Users/liujianbo/Desktop/skill/电影资讯聚合助手" ~/.agents/skills/movie-news-aggregator
-```
 
 ## 快速上手对话示例
 
