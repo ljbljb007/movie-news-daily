@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import json
 import os
+import time
+import urllib.error
 import urllib.request
 from typing import Any, Dict, List
 
@@ -28,17 +30,26 @@ def chat_json(system_prompt: str, user_prompt: str, timeout: int = 60) -> Dict[s
             {"role": "user", "content": user_prompt},
         ],
     }
-    req = urllib.request.Request(
-        f"{base_url}/chat/completions",
-        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
-        headers={
-            "Content-Type": "application/json",
-            "Authorization": f"Bearer {api_key}",
-        },
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        body = json.loads(resp.read().decode("utf-8"))
+    data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+    body = None
+    for attempt in range(4):
+        req = urllib.request.Request(
+            f"{base_url}/chat/completions",
+            data=data,
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {api_key}",
+            },
+            method="POST",
+        )
+            try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+            break
+                except urllib.error.HTTPError as e:
+                    if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
+                        raise
+                    time.sleep(5 * (2 ** attempt))
     content = body["choices"][0]["message"]["content"]
     return json.loads(content)
 
