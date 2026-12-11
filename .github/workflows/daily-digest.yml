@@ -1,0 +1,59 @@
+name: Daily Movie Digest
+
+on:
+  schedule:
+    # 每天北京时间 21:00 (UTC 13:00) 自动更新一次
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Restore aggregator cache (SQLite & snapshots)
+        uses: actions/cache@v4
+        with:
+          path: .movie-news-aggregator
+          key: movie-news-db-${{ github.run_id }}
+          restore-keys: |
+            movie-news-db-
+
+      - name: Restore existing archive from site branch
+        run: |
+          mkdir -p dist/archive
+          if git ls-remote --exit-code --heads origin site >/dev/null 2>&1; then
+            git fetch origin site --depth=1
+            git checkout origin/site -- archive || true
+            if [ -d archive ]; then
+              cp -rn archive/* dist/archive/ 2>/dev/null || true
+              rm -rf archive
+            fi
+          fi
+
+      - name: Fetch movie news and build static site
+        env:
+          MOVIE_LLM_API_KEY: ${{ secrets.MOVIE_LLM_API_KEY }}
+          MOVIE_LLM_BASE_URL: ${{ secrets.MOVIE_LLM_BASE_URL }}
+          MOVIE_LLM_MODEL: ${{ secrets.MOVIE_LLM_MODEL }}
+          TZ: Asia/Shanghai
+        run: |
+          python3 scripts/build_site.py --data-dir ./.movie-news-aggregator --out-dir ./dist
+
+      - name: Publish dist/ to site branch (for Cloudflare Pages)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: site
+          publish_dir: ./dist
+          commit_message: "chore: update movie digest $(date +'%Y-%m-%d')"

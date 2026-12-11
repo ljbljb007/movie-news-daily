@@ -1,0 +1,214 @@
+{
+  "version": "1.0.0",
+  "sources": [
+    {
+      "id": "douban_showing",
+      "name": "豆瓣正在热映",
+      "type": "douban_collection",
+      "collection_id": "movie_showing",
+      "count": 15,
+      "enabled": true,
+      "lang": "zh",
+      "category": "chart",
+      "ttl_seconds": 1800
+    },
+    {
+      "id": "douban_weekly",
+      "name": "豆瓣一周口碑榜",
+      "type": "douban_collection",
+      "collection_id": "movie_weekly_best",
+      "count": 12,
+      "enabled": true,
+      "lang": "zh",
+      "category": "chart",
+      "ttl_seconds": 3600
+    },
+    {
+      "id": "douban_hot",
+      "name": "豆瓣热门电影",
+      "type": "douban_collection",
+      "collection_id": "movie_hot_gaia",
+      "count": 12,
+      "enabled": true,
+      "lang": "zh",
+      "category": "chart",
+      "ttl_seconds": 3600
+    },
+    {
+      "id": "douban_soon",
+      "name": "豆瓣即将上映",
+      "type": "douban_collection",
+      "collection_id": "movie_soon",
+      "count": 15,
+      "enabled": true,
+      "lang": "zh",
+      "category": "release",
+      "ttl_seconds": 3600
+    },
+    {
+      "id": "douban_realtime",
+      "name": "豆瓣实时热门电影",
+      "type": "douban_collection",
+      "collection_id": "movie_real_time_hotest",
+      "count": 10,
+      "enabled": true,
+      "lang": "zh",
+      "category": "chart",
+      "ttl_seconds": 1800
+    },
+    {
+      "id": "douban_reviews",
+      "name": "豆瓣热映高赞长评",
+      "type": "douban_reviews",
+      "top_movies": 3,
+      "reviews_per_movie": 2,
+      "enabled": true,
+      "lang": "zh",
+      "category": "review",
+      "ttl_seconds": 3600
+    },
+    {
+      "id": "maoyan_boxoffice",
+      "name": "猫眼实时票房大盘",
+      "type": "maoyan_boxoffice",
+      "enabled": true,
+      "lang": "zh",
+      "category": "boxoffice",
+      "ttl_seconds": 900
+    },
+    {
+      "id": "maoyan_showing",
+      "name": "猫眼热映列表",
+      "type": "maoyan_showing",
+      "enabled": true,
+      "lang": "zh",
+      "category": "chart",
+      "ttl_seconds": 1800
+    },
+    {
+      "id": "maoyan_coming",
+      "name": "猫眼即将上映",
+      "type": "maoyan_coming",
+      "enabled": true,
+      "lang": "zh",
+      "category": "release",
+      "ttl_seconds": 3600
+    },
+    {
+      "id": "maoyan_expected",
+      "name": "猫眼最受期待榜",
+      "type": "maoyan_expected",
+      "enabled": true,
+      "lang": "zh",
+      "category": "release",
+      "ttl_seconds": 3600
+    },
+    {
+      "id": "rss_variety",
+      "name": "Variety Film",
+      "type": "rss",
+      "url": "https://variety.com/v/film/feed/",
+      "enabled": true,
+      "lang": "en",
+      "category": "industry",
+      "ttl_seconds": 1200
+    },
+    {
+      "id": "rss_deadline",
+      "name": "Deadline Film",
+      "type": "rss",
+      "url": "https://deadline.com/v/film/feed/",
+      "enabled": true,
+      "lang": "en",
+      "category": "industry",
+      "ttl_seconds": 1200
+    },
+    {
+      "id": "rss_thr",
+      "name": "The Hollywood Reporter",
+      "type": "rss",
+      "url": "https://www.hollywoodreporter.com/c/movies/feed/",
+      "enabled": true,
+      "lang": "en",
+      "category": "industry",
+      "ttl_seconds": 1200
+    },
+    {
+      "id": "rss_indiewire",
+      "name": "IndieWire",
+      "type": "rss",
+      "url": "https://www.indiewire.com/feed/",
+      "enabled": true,
+      "lang": "en",
+      "category": "review",
+      "ttl_seconds": 1200
+    },
+    {
+      "id": "rss_collider",
+      "name": "Collider Movies",
+      "type": "rss",
+      "url": "https://collider.com/feed/category/movie-news/",
+      "enabled": true,
+      "lang": "en",
+      "category": "news",
+      "ttl_seconds": 1200
+    },
+    {
+      "id": "cn_1905",
+      "name": "1905电影网快讯",
+      "type": "cn_1905",
+      "url": "https://www.1905.com/list-p-catid-220.html",
+      "enabled": true,
+      "lang": "zh",
+      "category": "news",
+      "ttl_seconds": 1200
+    },
+    {
+      "id": "hot_baidu_movie",
+      "name": "百度电影热搜",
+      "type": "baidu_movie_hot",
+      "enabled": true,
+      "lang": "zh",
+      "category": "hot",
+      "ttl_seconds": 1200
+    },
+    {
+      "id": "hot_weibo_movie",
+      "name": "微博电影热搜词",
+      "type": "weibo_movie_hot",
+      "enabled": true,
+      "lang": "zh",
+      "category": "hot",
+      "ttl_seconds": 900
+    },
+    {
+      "id": "hot_bilibili_movie",
+      "name": "B站影视榜",
+      "type": "bilibili_movie_rank",
+      "enabled": true,
+      "lang": "zh",
+      "category": "review",
+      "ttl_seconds": 1800
+    }
+  ],
+  "custom_rss": [],
+  "dailyhot_base_url": "",
+  "dailyhot_routes": [
+    "douban-movie"
+  ],
+  "preferences": {
+    "watch_keywords": [],
+    "mute_keywords": [],
+    "digest_time": "21:00",
+    "max_articles_per_round": 16,
+    "notify": {
+      "macos_desktop": true,
+      "wecom_webhook": "",
+      "feishu_webhook": "",
+      "dingtalk_webhook": "",
+      "dingtalk_secret": "",
+      "bark_url": "",
+      "ntfy_topic": ""
+    }
+  }
+}
