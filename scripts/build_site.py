@@ -87,8 +87,15 @@ def main() -> int:
     if not args.skip_fetch:
         if has_llm:
             print("[build_site] Running auto-run with LLM curation...")
-            res = _run_cli(data_dir, ["auto-run", "--no-jitter", "--limit-pending", "35"])
-            print(json.dumps({k: v for k, v in res.items() if k != "fetch"}, ensure_ascii=False))
+            try:
+                res = _run_cli(data_dir, ["auto-run", "--no-jitter", "--limit-pending", "35"])
+                print(json.dumps({k: v for k, v in res.items() if k != "fetch"}, ensure_ascii=False))
+            except RuntimeError as e:
+                # Never let an LLM outage block the daily publish: fall back to
+                # fetch-only so box office/charts still update on schedule.
+                print(f"[build_site] LLM curation failed ({e}); falling back to fetch-only.", file=sys.stderr)
+                res = _run_cli(data_dir, ["fetch", "--no-jitter", "--limit-pending", "35"])
+                print(f"[build_site] Fetched {res.get('fetched_total', 0)} items, degraded: {len(res.get('degraded_sources', []))}")
         else:
             print("[build_site] MOVIE_LLM_API_KEY not set; running fetch only (box office & charts will still update).")
             res = _run_cli(data_dir, ["fetch", "--no-jitter", "--limit-pending", "35"])
