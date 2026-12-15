@@ -20,42 +20,60 @@ def chat_json(system_prompt: str, user_prompt: str, timeout: int = 120) -> Dict[
         raise RuntimeError("MOVIE_LLM_API_KEY / OPENAI_API_KEY is not set.")
     base_url = (os.environ.get("MOVIE_LLM_BASE_URL") or os.environ.get("OPENAI_BASE_URL") or "https://api.openai.com/v1").rstrip("/")
     model = os.environ.get("MOVIE_LLM_MODEL") or "gpt-4o-mini"
+    # Free-tier Gemini models are frequently overloaded (503 / read
+    # timeout) for days at a time; fall back to sibling models on the
+    # same endpoint/key instead of losing the whole edition.
+    fallbacks = [
+        m.strip()
+        for m in (os.environ.get("MOVIE_LLM_FALLBACK_MODELS") or "gemini-3.6-flash,gemini-3.5-flash-lite").split(",")
+        if m.strip()
+    ]
+    models = [model] + [m for m in fallbacks if m != model]
 
-    payload = {
-        "model": model,
-        "temperature": 0.2,
-        "response_format": {"type": "json_object"},
-        "messages": [
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": user_prompt},
-        ],
-    }
-    data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
     body = None
-    for attempt in range(4):
-        req = urllib.request.Request(
-            f"{base_url}/chat/completions",
-            data=data,
-            headers={
-                "Content-Type": "application/json",
-                "Authorization": f"Bearer {key}",
-            },
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                body = json.loads(resp.read().decode("utf-8"))
+    last_exc: Exception | None = None
+    for model_idx, cur_model in enumerate(models):
+        payload = {
+            "model": cur_model,
+            "temperature": 0.2,
+            "response_format": {"type": "json_object"},
+            "messages": [
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+        }
+        data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        attempts = 4 if model_idx == 0 else 2
+        for attempt in range(attempts):
+            req = urllib.request.Request(
+                f"{base_url}/chat/completions",
+                data=data,
+                headers={
+                    "Content-Type": "application/json",
+                    "Authorization": f"Bearer {key}",
+                },
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    body = json.loads(resp.read().decode("utf-8"))
+                break
+            except urllib.error.HTTPError as e:
+                last_exc = e
+                if e.code not in (429, 500, 502, 503, 504):
+                    raise
+                if attempt < attempts - 1:
+                    time.sleep(5 * (2 ** attempt))
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+                # Read timeouts / connection resets are transient too;
+                # retry them like 5xx instead of failing curation.
+                last_exc = e
+                if attempt < attempts - 1:
+                    time.sleep(5 * (2 ** attempt))
+        if body is not None:
             break
-        except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
-                raise
-            time.sleep(5 * (2 ** attempt))
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
-            # Read timeouts / connection resets are transient too; retry
-            # them like 5xx instead of failing the whole curation.
-            if attempt == 3:
-                raise
-            time.sleep(5 * (2 ** attempt))
+    if body is None:
+        raise last_exc  # type: ignore[misc]
     content = body["choices"][0]["message"]["content"]
     return json.loads(content)
 
