@@ -14,7 +14,7 @@ def is_llm_configured() -> bool:
     return bool(os.environ.get("MOVIE_LLM_API_KEY") or os.environ.get("OPENAI_API_KEY"))
 
 
-def chat_json(system_prompt: str, user_prompt: str, timeout: int = 60) -> Dict[str, Any]:
+def chat_json(system_prompt: str, user_prompt: str, timeout: int = 120) -> Dict[str, Any]:
     key = os.environ.get("MOVIE_LLM_API_KEY") or os.environ.get("OPENAI_API_KEY") or ""
     if not key:
         raise RuntimeError("MOVIE_LLM_API_KEY / OPENAI_API_KEY is not set.")
@@ -48,6 +48,12 @@ def chat_json(system_prompt: str, user_prompt: str, timeout: int = 60) -> Dict[s
             break
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
+                raise
+            time.sleep(5 * (2 ** attempt))
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            # Read timeouts / connection resets are transient too; retry
+            # them like 5xx instead of failing the whole curation.
+            if attempt == 3:
                 raise
             time.sleep(5 * (2 ** attempt))
     content = body["choices"][0]["message"]["content"]
@@ -88,4 +94,4 @@ def llm_curate(articles: List[Dict[str, Any]], existing_clusters: List[Dict[str,
         "\"summary_zh\": \"一句话摘要\", \"key_points\": [\"要点1\", \"要点2\"], \"movie_entities\": [\"片名\"]}]}"
     )
     user_p = json.dumps({"existing_today_clusters": compact_existing, "articles": articles}, ensure_ascii=False)
-    return chat_json(sys_p, user_p, timeout=90)
+    return chat_json(sys_p, user_p, timeout=240)
