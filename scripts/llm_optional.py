@@ -23,9 +23,17 @@ def chat_json(system_prompt: str, user_prompt: str, timeout: int = 120) -> Dict[
     # Free-tier Gemini models are frequently overloaded (503 / read
     # timeout) for days at a time; fall back to sibling models on the
     # same endpoint/key instead of losing the whole edition.
+    # Sibling-model fallbacks only make sense on the Gemini endpoint;
+    # other OpenAI-compatible providers (e.g. OpenRouter) use just the
+    # configured model unless MOVIE_LLM_FALLBACK_MODELS is set.
+    default_fallbacks = (
+        "gemini-3.6-flash,gemini-3.5-flash-lite"
+        if "generativelanguage.googleapis.com" in base_url
+        else ""
+    )
     fallbacks = [
         m.strip()
-        for m in (os.environ.get("MOVIE_LLM_FALLBACK_MODELS") or "gemini-3.6-flash,gemini-3.5-flash-lite").split(",")
+        for m in (os.environ.get("MOVIE_LLM_FALLBACK_MODELS") or default_fallbacks).split(",")
         if m.strip()
     ]
     models = [model] + [m for m in fallbacks if m != model]
