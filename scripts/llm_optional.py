@@ -43,7 +43,7 @@ def chat_json(system_prompt: str, user_prompt: str, timeout: int = 120) -> Dict[
             ],
         }
         data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
-        attempts = 4 if model_idx == 0 else 2
+        attempts = 2 if model_idx == 0 else 1
         for attempt in range(attempts):
             req = urllib.request.Request(
                 f"{base_url}/chat/completions",
@@ -72,6 +72,7 @@ def chat_json(system_prompt: str, user_prompt: str, timeout: int = 120) -> Dict[
                     time.sleep(5 * (2 ** attempt))
         if body is not None:
             break
+        print(f"[llm] model {cur_model} failed: {last_exc}", flush=True)
     if body is None:
         raise last_exc  # type: ignore[misc]
     content = body["choices"][0]["message"]["content"]
