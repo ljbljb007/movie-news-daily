@@ -26,11 +26,19 @@ def chat_json(system_prompt: str, user_prompt: str, timeout: int = 120) -> Dict[
     # Sibling-model fallbacks only make sense on the Gemini endpoint;
     # other OpenAI-compatible providers (e.g. OpenRouter) use just the
     # configured model unless MOVIE_LLM_FALLBACK_MODELS is set.
-    default_fallbacks = (
-        "gemini-3.6-flash,gemini-3.5-flash-lite"
-        if "generativelanguage.googleapis.com" in base_url
-        else ""
-    )
+    if "generativelanguage.googleapis.com" in base_url:
+        default_fallbacks = "gemini-3.6-flash,gemini-3.5-flash-lite"
+    elif "openrouter.ai" in base_url:
+        # Free GLM route is frequently 429 rate-limited; fall through to
+        # other :free models (checked 2026-12-15) and finally the
+        # openrouter/free meta-router. All entries are $0 routes.
+        default_fallbacks = (
+            "meta/muse-ember-1.1:free,"
+            "nvidia/nemotron-3-ultra-550b-a55b:free,"
+            "openrouter/free"
+        )
+    else:
+        default_fallbacks = ""
     fallbacks = [
         m.strip()
         for m in (os.environ.get("MOVIE_LLM_FALLBACK_MODELS") or default_fallbacks).split(",")
