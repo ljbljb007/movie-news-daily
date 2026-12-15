@@ -26,7 +26,16 @@ def _run_cli(data_dir: Path, cli_args: List[str]) -> dict:
         print(stderr, file=sys.stderr)
     if proc.returncode != 0:
         raise RuntimeError(f"Command failed ({proc.returncode}): {' '.join(cli_args)}\n{stdout}\n{stderr}")
-    return json.loads(stdout) if stdout else {}
+    if not stdout:
+        return {}
+    try:
+        return json.loads(stdout)
+    except json.JSONDecodeError:
+        # Tolerate stray log lines before the JSON payload on stdout.
+        start = stdout.find("{")
+        if start < 0:
+            raise
+        return json.loads(stdout[start:])
 
 
 def _render_archive_index(entries: List[Tuple[str, str]]) -> str:

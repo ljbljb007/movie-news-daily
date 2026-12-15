@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -88,7 +89,7 @@ def chat_json(system_prompt: str, user_prompt: str, timeout: int = 120) -> Dict[
                     time.sleep(5 * (2 ** attempt))
         if body is not None:
             break
-        print(f"[llm] model {cur_model} failed: {last_exc}", flush=True)
+        print(f"[llm] model {cur_model} failed: {last_exc}", file=sys.stderr, flush=True)
     if body is None:
         raise last_exc  # type: ignore[misc]
     content = body["choices"][0]["message"]["content"]
