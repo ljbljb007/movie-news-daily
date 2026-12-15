@@ -651,7 +651,10 @@ class Storage:
     # ---------- Runs & Stats ----------
 
     def record_run(self, mode: str, fetched_total: int, new_items: int, anomalies: int, degraded: List[Dict[str, Any]]) -> str:
-        run_id = f"run_{now_utc8().strftime('%Y%m%d_%H%M%S')}"
+        # Microsecond precision: a fast LLM failure (e.g. HTTP 401) makes
+        # build_site fall back to fetch-only within the same second, and a
+        # second-resolution run_id would collide on the PRIMARY KEY.
+        run_id = f"run_{now_utc8().strftime('%Y%m%d_%H%M%S_%f')}"
         ts = now_iso()
         self.conn.execute(
             """
