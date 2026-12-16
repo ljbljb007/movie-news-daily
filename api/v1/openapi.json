@@ -1,0 +1,69 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "电影资讯日报 API",
+    "version": "1",
+    "description": "只读静态 JSON，无需鉴权；每日更新一次，建议缓存。摘要为 AI 生成，原文版权归来源媒体。"
+  },
+  "servers": [
+    {
+      "url": "https://movie.297281.xyz"
+    }
+  ],
+  "paths": {
+    "/api/v1/latest.json": {
+      "get": {
+        "summary": "最新一期日报（精选/票房/榜单）",
+        "responses": {
+          "200": {
+            "description": "Edition object"
+          }
+        }
+      }
+    },
+    "/api/v1/archive.json": {
+      "get": {
+        "summary": "往期索引",
+        "responses": {
+          "200": {
+            "description": "Edition list"
+          }
+        }
+      }
+    },
+    "/api/v1/date/{date}.json": {
+      "get": {
+        "summary": "指定日期一期（YYYY-MM-DD）",
+        "parameters": [
+          {
+            "name": "date",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Edition object"
+          },
+          "404": {
+            "description": "该日期无日报（返回 404.html）"
+          }
+        }
+      }
+    },
+    "/feed.json": {
+      "get": {
+        "summary": "JSON Feed 1.1 精选条目",
+        "responses": {
+          "200": {
+            "description": "JSON Feed"
+          }
+        }
+      }
+    }
+  }
+}
