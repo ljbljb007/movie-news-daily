@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import html
+import json
 from typing import Any, Dict, List
 
 CATEGORY_LABELS = {
@@ -262,12 +263,56 @@ def render_html_digest(payload: Dict[str, Any]) -> str:
     else:
         degraded_banner = '<div class="notice ok">✅ 豆瓣 Rexxar 移动端接口、猫眼实时票房、国际电影 RSS 与中文热榜本轮均运行正常。</div>'
 
+    site_base = "https://movie.297281.xyz"
+    page_url = f"{site_base}/archive/{date_str}.html"
+    meta_desc = (
+        f"{date_str} 电影资讯日报：AI 精编 {len(clusters)} 条电影行业精选事件，"
+        "含猫眼实时票房大盘、豆瓣口碑榜与多源合并报道出处。"
+    )
+    json_ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": f"电影资讯日报 · {date_str}",
+        "url": page_url,
+        "datePublished": gen_at,
+        "numberOfItems": len(clusters),
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": i + 1,
+                "name": c.get("title_zh") or "",
+                "url": ((c.get("sources") or [{}])[0].get("url") or page_url),
+            }
+            for i, c in enumerate(clusters)
+        ],
+    }
+    json_ld_text = json.dumps(json_ld, ensure_ascii=False).replace("</", "<\\/")
+    footer_html = (
+        '<footer style="margin:28px 0 8px;text-align:center;font-size:13px;opacity:.75">'
+        f'<a href="{site_base}/archive/">往期归档</a> · '
+        f'<a href="{site_base}/feed.xml">RSS</a> · '
+        f'<a href="{site_base}/feed.json">JSON Feed</a> · '
+        f'<a href="{site_base}/llms.txt">llms.txt</a> · '
+        f'<a href="{site_base}/sitemap.xml">Sitemap</a>'
+        '<div style="margin-top:6px">摘要由 AI 精编生成，原文版权归各来源媒体所有，引用请注明期号与出处。</div>'
+        "</footer>"
+    )
+
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>电影资讯日报 · {_esc(date_str)}</title>
+<meta name="description" content="{_esc(meta_desc)}">
+<link rel="canonical" href="{_esc(page_url)}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="电影资讯日报 · {_esc(date_str)}">
+<meta property="og:description" content="{_esc(meta_desc)}">
+<meta property="og:url" content="{_esc(page_url)}">
+<link rel="alternate" type="application/rss+xml" title="电影资讯日报 RSS" href="{site_base}/feed.xml">
+<link rel="alternate" type="application/feed+json" title="电影资讯日报 JSON Feed" href="{site_base}/feed.json">
+<script type="application/ld+json">{json_ld_text}</script>
 <script>
 (function() {{
   var mode = 'auto';
@@ -469,6 +514,7 @@ def render_html_digest(payload: Dict[str, Any]) -> str:
   <main class="stories" id="storiesList">
     {''.join(cards_html) if cards_html else '<div class="panel">今日暂未保存精编事件，请先运行抓取与 AI 筛选流程。</div>'}
   </main>
+  {footer_html}
 </div>
 <script>
 (function() {{

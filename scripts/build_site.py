@@ -127,6 +127,125 @@ def _inject_archive_link(html_text: str) -> str:
     return html_text
 
 
+
+SITE_BASE = "https://movie.297281.xyz"
+
+
+def _xml_esc(val) -> str:
+    return html.escape(str(val or ""), quote=True)
+
+
+def _feed_items(payload: dict) -> list:
+    date_str = payload.get("date", "")
+    gen_at = payload.get("generated_at", "")
+    items = []
+    for i, c in enumerate(payload.get("clusters") or []):
+        sources = c.get("sources") or []
+        lines = [c.get("summary_zh") or ""]
+        lines += [f"- {kp}" for kp in (c.get("key_points") or [])]
+        for src in sources:
+            pub = f" ({src.get('published_at')})" if src.get("published_at") else ""
+            lines.append(f"来源：{src.get('source_name') or ''}{pub} {src.get('url') or ''}".strip())
+        items.append({
+            "id": c.get("cluster_id") or f"{date_str}-{i + 1}",
+            "url": f"{SITE_BASE}/archive/{date_str}.html",
+            "external_url": (sources[0].get("url") if sources else "") or f"{SITE_BASE}/archive/{date_str}.html",
+            "title": c.get("title_zh") or "",
+            "summary": c.get("summary_zh") or "",
+            "content_text": "\n".join(x for x in lines if x),
+            "date_published": gen_at,
+            "tags": [t for t in [c.get("category"), c.get("importance")] if t],
+            "_sources": sources,
+        })
+    return items
+
+
+def _write_machine_files(out_dir: Path, payload: dict, entries) -> None:
+    """Robots/sitemap/llms/feeds/404 so agents can discover and cite the daily."""
+    date_str = payload.get("date", "")
+    gen_at = payload.get("generated_at", "")
+    items = _feed_items(payload)
+
+    (out_dir / "robots.txt").write_text(
+        "User-agent: *\n"
+        "Allow: /\n"
+        f"Sitemap: {SITE_BASE}/sitemap.xml\n",
+        encoding="utf-8",
+    )
+
+    urls = [(f"{SITE_BASE}/", date_str), (f"{SITE_BASE}/archive/", date_str)]
+    urls += [(f"{SITE_BASE}/archive/{d}.html", d) for d, _ in entries]
+    sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for loc, lastmod in urls:
+        sitemap.append(f"  <url><loc>{_xml_esc(loc)}</loc><lastmod>{_xml_esc(lastmod)}</lastmod></url>")
+    sitemap.append("</urlset>")
+    (out_dir / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8")
+
+    (out_dir / "llms.txt").write_text(
+        "# 电影资讯日报 (Movie News Daily)\n\n"
+        "> 每日 AI 精编的中文电影行业日报：精选事件（中文标题/一句话摘要/核心要点/多源出处）、"
+        "猫眼实时票房大盘、豆瓣口碑榜。每天北京时间 21:00 更新一期，偶有延迟；"
+        "引用时请注明期号日期与生成时间，摘要为 AI 生成，原文版权归各来源媒体所有。\n\n"
+        "## 入口\n"
+        f"- 最新一期（人类阅读）: {SITE_BASE}/\n"
+        f"- JSON Feed（Agent 首选，结构化精选条目）: {SITE_BASE}/feed.json\n"
+        f"- RSS: {SITE_BASE}/feed.xml\n"
+        f"- 往期归档索引: {SITE_BASE}/archive/\n"
+        f"- 单期页面规律: {SITE_BASE}/archive/YYYY-MM-DD.html\n"
+        f"- Sitemap: {SITE_BASE}/sitemap.xml\n\n"
+        "## 说明\n"
+        "- 只读公开站点，无需注册、鉴权或 API Key；请勿高频抓取，feed 每日只更新一次，建议缓存。\n"
+        "- feed 条目字段：id/title/summary/content_text/date_published/tags/url/external_url（原文出处）。\n"
+        f"- 当前期号：{date_str}，生成时间：{gen_at}。若期号不是今天，说明今日一期尚未发布。\n",
+        encoding="utf-8",
+    )
+
+    feed = {
+        "version": "https://jsonfeed.org/version/1.1",
+        "title": "电影资讯日报",
+        "home_page_url": f"{SITE_BASE}/",
+        "feed_url": f"{SITE_BASE}/feed.json",
+        "description": "每日 AI 精编电影行业精选事件，含摘要、要点与多源出处。",
+        "language": "zh-CN",
+        "items": [{k: v for k, v in it.items() if not k.startswith("_")} for it in items],
+    }
+    (out_dir / "feed.json").write_text(json.dumps(feed, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    from email.utils import format_datetime
+    from datetime import datetime
+    try:
+        pub_date = format_datetime(datetime.fromisoformat(gen_at))
+    except Exception:
+        pub_date = ""
+    rss = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0"><channel>',
+           "<title>电影资讯日报</title>", f"<link>{SITE_BASE}/</link>",
+           "<description>每日 AI 精编电影行业精选事件，含摘要、要点与多源出处。</description>",
+           "<language>zh-CN</language>"]
+    if pub_date:
+        rss.append(f"<lastBuildDate>{pub_date}</lastBuildDate>")
+    for it in items:
+        rss.append("<item>"
+                   f"<title>{_xml_esc(it['title'])}</title>"
+                   f"<link>{_xml_esc(it['external_url'])}</link>"
+                   f"<guid isPermaLink=\"false\">{_xml_esc(it['id'])}</guid>"
+                   f"<description>{_xml_esc(it['content_text'])}</description>"
+                   + (f"<pubDate>{pub_date}</pubDate>" if pub_date else "")
+                   + "</item>")
+    rss.append("</channel></rss>")
+    (out_dir / "feed.xml").write_text("\n".join(rss) + "\n", encoding="utf-8")
+
+    (out_dir / "404.html").write_text(
+        "<!DOCTYPE html><html lang=\"zh-CN\"><head><meta charset=\"UTF-8\">"
+        "<title>404 · 电影资讯日报</title></head><body>"
+        "<h1>404 页面不存在</h1>"
+        f"<p>返回<a href=\"{SITE_BASE}/\">今日日报</a>或<a href=\"{SITE_BASE}/archive/\">往期归档</a>；"
+        f"机器可读入口见 <a href=\"{SITE_BASE}/llms.txt\">llms.txt</a>。</p>"
+        "</body></html>\n",
+        encoding="utf-8",
+    )
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Generate static HTML site for Cloudflare Pages")
     parser.add_argument("--data-dir", default=str(ROOT_DIR / ".movie-news-aggregator"))
@@ -158,7 +277,7 @@ def main() -> int:
             res = _run_cli(data_dir, ["fetch", "--no-jitter", "--limit-pending", "35"])
             print(f"[build_site] Fetched {res.get('fetched_total', 0)} items, degraded: {len(res.get('degraded_sources', []))}")
 
-    dig = _run_cli(data_dir, ["digest", "--format", "html"])
+    dig = _run_cli(data_dir, ["digest", "--format", "site"])
     html_path = Path(dig["html_path"])
     date_str = dig["date"]
 
@@ -182,6 +301,13 @@ def main() -> int:
         entries.append((p.stem, p.name))
 
     (archive_dir / "index.html").write_text(_render_archive_index(entries[:60]), encoding="utf-8")
+
+    payload = {}
+    json_path = dig.get("json_path")
+    if json_path and Path(json_path).exists():
+        payload = json.loads(Path(json_path).read_text(encoding="utf-8"))
+    payload.setdefault("date", date_str)
+    _write_machine_files(out_dir, payload, entries)
     print(f"[build_site] Built {out_dir / 'index.html'} (date={date_str}, archives={len(entries)})")
     return 0
 

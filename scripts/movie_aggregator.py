@@ -266,7 +266,12 @@ def cmd_digest(args: argparse.Namespace, storage: Storage) -> Dict[str, Any]:
         out["markdown_path"] = str(md_path)
         out["markdown"] = md_text
 
-    if args.format in ("html", "all"):
+    if args.format in ("json", "site", "all"):
+        json_path = storage.reports_dir / f"movie-digest-{date_str}.json"
+        json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        out["json_path"] = str(json_path)
+
+    if args.format in ("html", "site", "all"):
         html_text = render_html_digest(payload)
         html_path = storage.reports_dir / f"movie-digest-{date_str}.html"
         html_path.write_text(html_text, encoding="utf-8")
@@ -459,7 +464,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_dig = sub.add_parser("digest", help="Generate daily Markdown and/or interactive HTML movie newspaper")
     p_dig.add_argument("--date", default="")
-    p_dig.add_argument("--format", choices=["markdown", "html", "all"], default="all")
+    p_dig.add_argument("--format", choices=["markdown", "html", "json", "site", "all"], default="all")
     p_dig.add_argument("--notify", action="store_true")
 
     p_info = sub.add_parser("movie-info", help="Look up movie details via Douban Rexxar + Maoyan")
