@@ -77,6 +77,10 @@ def chat_json(system_prompt: str, user_prompt: str, timeout: int = 120) -> Dict[
                 break
             except urllib.error.HTTPError as e:
                 last_exc = e
+                if e.code in (400, 404):
+                    # Model retired/renamed on this provider: skip to the
+                    # next fallback instead of aborting the whole chain.
+                    break
                 if e.code not in (429, 500, 502, 503, 504):
                     raise
                 if attempt < attempts - 1:
