@@ -153,7 +153,7 @@ def _feed_items(payload: dict) -> list:
             "title": c.get("title_zh") or "",
             "summary": c.get("summary_zh") or "",
             "content_text": "\n".join(x for x in lines if x),
-            "date_published": gen_at,
+            "date_published": (sorted(str(x.get("published_at")) for x in sources if x.get("published_at")) or [gen_at])[0],
             "tags": [t for t in [c.get("category"), c.get("importance")] if t],
             "_sources": sources,
         })
@@ -193,7 +193,11 @@ def _write_machine_files(out_dir: Path, payload: dict, entries) -> None:
         f"- RSS: {SITE_BASE}/feed.xml\n"
         f"- 往期归档索引: {SITE_BASE}/archive/\n"
         f"- 单期页面规律: {SITE_BASE}/archive/YYYY-MM-DD.html\n"
-        f"- Sitemap: {SITE_BASE}/sitemap.xml\n\n"
+        f"- Sitemap: {SITE_BASE}/sitemap.xml\n"
+        f"- API 最新一期: {SITE_BASE}/api/v1/latest.json\n"
+        f"- API 往期索引: {SITE_BASE}/api/v1/archive.json\n"
+        f"- API 单期: {SITE_BASE}/api/v1/date/YYYY-MM-DD.json\n"
+        f"- OpenAPI: {SITE_BASE}/api/v1/openapi.json\n\n"
         "## 说明\n"
         "- 只读公开站点，无需注册、鉴权或 API Key；请勿高频抓取，feed 每日只更新一次，建议缓存。\n"
         "- feed 条目字段：id/title/summary/content_text/date_published/tags/url/external_url（原文出处）。\n"
@@ -230,7 +234,7 @@ def _write_machine_files(out_dir: Path, payload: dict, entries) -> None:
                    f"<link>{_xml_esc(it['external_url'])}</link>"
                    f"<guid isPermaLink=\"false\">{_xml_esc(it['id'])}</guid>"
                    f"<description>{_xml_esc(it['content_text'])}</description>"
-                   + (f"<pubDate>{pub_date}</pubDate>" if pub_date else "")
+                   + (f"<pubDate>{_rfc822(it.get('date_published')) or pub_date}</pubDate>" if (pub_date or it.get("date_published")) else "")
                    + "</item>")
     rss.append("</channel></rss>")
     (out_dir / "feed.xml").write_text("\n".join(rss) + "\n", encoding="utf-8")
@@ -244,6 +248,116 @@ def _write_machine_files(out_dir: Path, payload: dict, entries) -> None:
         "</body></html>\n",
         encoding="utf-8",
     )
+
+
+
+
+def _rfc822(iso_val) -> str:
+    from email.utils import format_datetime
+    from datetime import datetime
+    try:
+        return format_datetime(datetime.fromisoformat(str(iso_val)))
+    except Exception:
+        return ""
+
+
+def _api_edition(payload: dict) -> dict:
+    date_str = payload.get("date", "")
+    items = []
+    for i, c in enumerate(payload.get("clusters") or []):
+        sources = c.get("sources") or []
+        pub_times = sorted(str(x.get("published_at")) for x in sources if x.get("published_at"))
+        items.append({
+            "id": c.get("cluster_id") or f"{date_str}-{i + 1}",
+            "title_zh": c.get("title_zh") or "",
+            "title_orig": c.get("title_orig") or "",
+            "summary_zh": c.get("summary_zh") or "",
+            "key_points": c.get("key_points") or [],
+            "category": c.get("category") or "",
+            "importance": c.get("importance") or "",
+            "published_at": pub_times[0] if pub_times else None,
+            "movie_entities": c.get("movie_entities") or [],
+            "sources": [
+                {"name": x.get("source_name") or "", "title": x.get("orig_title") or "",
+                 "url": x.get("url") or "", "published_at": x.get("published_at")}
+                for x in sources
+            ],
+        })
+    return {
+        "version": "1",
+        "date": date_str,
+        "generated_at": payload.get("generated_at", ""),
+        "edition_url": f"{SITE_BASE}/archive/{date_str}.html",
+        "curated_count": len(items),
+        "items": items,
+        "box_overview": payload.get("box_overview") or {},
+        "maoyan_top": payload.get("maoyan_top") or [],
+        "douban_showing": payload.get("douban_showing") or [],
+        "douban_weekly": payload.get("douban_weekly") or [],
+        "degraded_sources": payload.get("degraded_sources") or [],
+        "stats": payload.get("stats") or {},
+    }
+
+
+def _write_api_files(out_dir: Path, payload: dict, entries) -> None:
+    """Versioned static JSON API under /api/v1/ (no auth, cache-friendly)."""
+    api_dir = out_dir / "api" / "v1"
+    date_dir = api_dir / "date"
+    date_dir.mkdir(parents=True, exist_ok=True)
+    archive_dir = out_dir / "archive"
+    edition = _api_edition(payload)
+    text = json.dumps(edition, ensure_ascii=False, indent=2)
+    (api_dir / "latest.json").write_text(text, encoding="utf-8")
+    if edition["date"]:
+        (date_dir / f"{edition['date']}.json").write_text(text, encoding="utf-8")
+        # Persist a copy inside archive/ (restored from site branch each run)
+        # so past editions' API files survive fresh CI runners.
+        archive_dir.mkdir(parents=True, exist_ok=True)
+        (archive_dir / f"{edition['date']}.json").write_text(text, encoding="utf-8")
+    # Rebuild date API files from persisted archive JSON copies.
+    known_dates = set()
+    for jf in sorted(archive_dir.glob("*.json")):
+        try:
+            data = json.loads(jf.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        d = data.get("date") or jf.stem
+        known_dates.add(d)
+        target = date_dir / f"{d}.json"
+        if not target.exists():
+            target.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    editions = []
+    for d, _fname in entries:
+        editions.append({
+            "date": d,
+            "url": f"{SITE_BASE}/archive/{d}.html",
+            "api_url": f"{SITE_BASE}/api/v1/date/{d}.json" if d in known_dates else None,
+        })
+    (api_dir / "archive.json").write_text(json.dumps({
+        "version": "1",
+        "latest_date": edition["date"],
+        "generated_at": edition["generated_at"],
+        "editions": editions,
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
+    (api_dir / "openapi.json").write_text(json.dumps({
+        "openapi": "3.1.0",
+        "info": {"title": "电影资讯日报 API", "version": "1",
+                 "description": "只读静态 JSON，无需鉴权；每日更新一次，建议缓存。摘要为 AI 生成，原文版权归来源媒体。"},
+        "servers": [{"url": SITE_BASE}],
+        "paths": {
+            "/api/v1/latest.json": {"get": {"summary": "最新一期日报（精选/票房/榜单）",
+                "responses": {"200": {"description": "Edition object"}}}},
+            "/api/v1/archive.json": {"get": {"summary": "往期索引",
+                "responses": {"200": {"description": "Edition list"}}}},
+            "/api/v1/date/{date}.json": {"get": {"summary": "指定日期一期（YYYY-MM-DD）",
+                "parameters": [{"name": "date", "in": "path", "required": True,
+                                "schema": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}}],
+                "responses": {"200": {"description": "Edition object"},
+                              "404": {"description": "该日期无日报（返回 404.html）"}}}},
+            "/feed.json": {"get": {"summary": "JSON Feed 1.1 精选条目",
+                "responses": {"200": {"description": "JSON Feed"}}}},
+        },
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def main() -> int:
@@ -308,6 +422,7 @@ def main() -> int:
         payload = json.loads(Path(json_path).read_text(encoding="utf-8"))
     payload.setdefault("date", date_str)
     _write_machine_files(out_dir, payload, entries)
+    _write_api_files(out_dir, payload, entries)
     print(f"[build_site] Built {out_dir / 'index.html'} (date={date_str}, archives={len(entries)})")
     return 0
 

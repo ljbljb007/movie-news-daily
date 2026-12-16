@@ -203,8 +203,15 @@ def render_html_digest(payload: Dict[str, Any]) -> str:
         srcs = c.get("sources") or []
         src_links = "".join(
             f'<li><span class="src-tag">{_esc(s.get("source_name"))}</span> '
-            f'<a href="{_esc(s.get("url"))}" target="_blank" rel="noopener noreferrer">{_esc(s.get("orig_title") or s.get("url"))}</a></li>'
+            f'<a href="{_esc(s.get("url"))}" target="_blank" rel="noopener noreferrer">{_esc(s.get("orig_title") or s.get("url"))}</a>'
+            + (f' <time datetime="{_esc(s.get("published_at"))}">{_esc(str(s.get("published_at"))[:16].replace("T", " "))}</time>' if s.get("published_at") else "")
+            + "</li>"
             for s in srcs
+        )
+        pub_times = sorted(str(x.get("published_at")) for x in srcs if x.get("published_at"))
+        time_badge = (
+            f'<span class="badge time"><time datetime="{_esc(pub_times[0])}">{_esc(pub_times[0][:16].replace("T", " "))}</time></span>'
+            if pub_times else ""
         )
         merge_badge = f'<span class="badge merge">合并 {src_count} 源</span>' if src_count > 1 else ""
         search_blob = _esc(f"{c.get('title_zh','')} {c.get('title_orig','')} {c.get('summary_zh','')} {' '.join(c.get('movie_entities') or [])}".lower())
@@ -216,6 +223,7 @@ def render_html_digest(payload: Dict[str, Any]) -> str:
                 <span class="badge imp">{_esc(imp_label)}</span>
                 <span class="badge cat">{_esc(cat_label)}</span>
                 {merge_badge}
+                {time_badge}
               </div>
               <h3 class="card-title">{_esc(c.get('title_zh'))}</h3>
               {orig_html}
