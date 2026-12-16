@@ -1,0 +1,9 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "电影资讯日报",
+  "home_page_url": "https://movie.297281.xyz/",
+  "feed_url": "https://movie.297281.xyz/feed.json",
+  "description": "每日 AI 精编电影行业精选事件，含摘要、要点与多源出处。",
+  "language": "zh-CN",
+  "items": []
+}
