@@ -1,716 +1,457 @@
 {
   "version": "1",
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T05:41:16+08:00",
-  "edition_url": "https://movie.297281.xyz/archive/2026-12-17.html",
-  "curated_count": 17,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T02:21:54+08:00",
+  "edition_url": "https://movie.297281.xyz/archive/2026-12-18.html",
+  "curated_count": 8,
   "items": [
     {
-      "id": "cls_9181a7b51b",
-      "title_zh": "《复仇者联盟5：毁灭日》与《沙丘3》同期上映 首周末全球票房预测达10.7亿美元",
+      "id": "cls_97cb1097eb",
+      "title_zh": "《复仇者联盟5》中国开画两日破4亿，豆瓣评分却跌至5.9",
       "title_orig": "",
-      "summary_zh": "《复仇者联盟5：毁灭日》与《沙丘3》同期上映，预计首周末全球票房合计10.7亿美元，前者预测8.76亿美元，后者1.95亿美元。",
+      "summary_zh": "《复仇者联盟5》12月16日中国上映后以96.3%的票房占比两日累计4.13亿元，但豆瓣评分由6.3跌至5.9，口碑下滑为后续走势蒙上阴影。",
       "key_points": [
-        "两片同期上映形成“Dunesday”观影事件",
-        "《复仇者联盟5：毁灭日》预测首周末全球票房8.76亿美元",
-        "《沙丘3》预测首周末全球票房1.95亿美元",
-        "合计预测达10.7亿美元，远超2023年“芭本海默”5.37亿美元"
+        "影片今日票房5558.61万元，累计4.13亿元，票房占比96.3%、排片占比73.1%，近乎独占市场",
+        "豆瓣评分由6.3下跌至5.9（95,475人评价），口碑异动信号明显",
+        "罗素兄弟执导，凯文·费奇、路易斯·斯波西托、乔纳森·施瓦茨监制，讲述三个宇宙的英雄遭遇前所未有的生存威胁",
+        "中国12月16日上映，全球领先开画"
       ],
-      "category": "review",
-      "importance": "S",
-      "published_at": "2026-12-17T00:24:53+08:00",
+      "category": "boxoffice",
+      "importance": "A",
+      "published_at": "2026-12-18T02:16:53+08:00",
       "movie_entities": [
-        "复仇者联盟5：毁灭日",
-        "沙丘3"
+        "复仇者联盟5"
       ],
       "sources": [
         {
-          "name": "电影异动雷达",
-          "title": "【豆瓣开分】《复仇者联盟5》豆瓣开分 6.3（56,154人评价）",
-          "url": "https://movie.douban.com/subject/36011202/",
-          "published_at": "2026-12-17T00:24:53+08:00"
-        },
-        {
-          "name": "电影异动雷达",
-          "title": "【票房破关】《复仇者联盟5》累计票房突破 3.00亿（当前 3.08亿）",
+          "name": "猫眼实时票房大盘",
+          "title": "《复仇者联盟5》实时票房 5558.61万（累计 4.13亿）",
           "url": "https://piaofang.maoyan.com/movie/1474442",
-          "published_at": "2026-12-17T00:24:53+08:00"
+          "published_at": "2026-12-18T02:16:53+08:00"
         },
         {
-          "name": "Variety Film",
-          "title": "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Result’",
-          "url": "https://variety.com/2026/film/news/avengers-doomsday-bad-rotten-tomatoes-reviews-concerns-wall-street-analyst-1236976551/",
-          "published_at": "Wed, 16 Dec 2026 15:54:42 +0000"
-        },
-        {
-          "name": "Deadline Film",
-          "title": "‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return",
-          "url": "https://deadline.com/2026/12/avengers-doomsday-what-the-critics-are-saying-marvel-1237251886/",
-          "published_at": "Wed, 16 Dec 2026 09:44:36 +0000"
-        },
-        {
-          "name": "Collider Movies",
-          "title": "‘Avengers: Doomsday’ and ‘Dune: Part 3’ Eye $1 Billion Box Office Debut",
-          "url": "https://collider.com/avengers-doomsday-dune-3-box-office-projections-billion/",
-          "published_at": "Wed, 16 Dec 2026 10:00:12 GMT"
+          "name": "电影异动雷达",
+          "title": "【口碑异动】《复仇者联盟5》豆瓣评分下跌至 5.9（原 6.3）",
+          "url": "https://movie.douban.com/subject/36011202/",
+          "published_at": "2026-12-18T02:17:12+08:00"
         }
       ]
     },
     {
-      "id": "cls_31db53ba86",
-      "title_zh": "约瑟夫·费因斯、丹尼·戴尔、萨默·H·豪威尔加盟雷德利·斯科特执导的《金银岛》",
-      "title_orig": "Joseph Fiennes, Danny Dyer & Summer H. Howell Join Ridley Scott’s ‘Treasure Island’",
-      "summary_zh": "雷德利·斯科特为索尼影业执导的《金银岛》确定三位新演员：约瑟夫·费因斯饰利维西医生，丹尼·戴尔和《凯莉》突破表现的萨默·H·豪威尔加盟。",
+      "id": "cls_ce67e2d573",
+      "title_zh": "《奥德赛》《The Invite》领跑伦敦影评人协会电影奖提名",
+      "title_orig": "'The Odyssey,' 'The Invite' Top Nominations for London Critics' Circle Film Awards",
+      "summary_zh": "伦敦影评人协会公布电影奖提名，《奥德赛》与《The Invite》领跑；年度女演员竞争过于激烈，提名席位由五席扩至六席。",
       "key_points": [
-        "雷德利·斯科特执导经典改编《金银岛》",
-        "约瑟夫·费因斯饰演利维西医生",
-        "丹尼·戴尔和新星萨默·H·豪威尔加盟",
-        "索尼影业出品"
+        "《奥德赛》与《The Invite》领跑本届提名",
+        "年度女演员提名由通常的五席增至六席",
+        "朱丽安·摩尔、Inde Navarette、桑德拉·惠勒、奥利维亚·王尔德均获认可"
       ],
-      "category": "industry",
-      "importance": "A",
-      "published_at": "Wed, 16 Dec 2026 18:00:00 +0000",
+      "category": "awards",
+      "importance": "B",
+      "published_at": "Thu, 17 Dec 2026 12:00:00 +0000",
       "movie_entities": [
-        "Treasure Island"
-      ],
-      "sources": [
-        {
-          "name": "Deadline Film",
-          "title": "Joseph Fiennes, Danny Dyer & Summer H. Howell Join Ridley Scott’s ‘Treasure Island’",
-          "url": "https://deadline.com/2026/12/summer-h-howell-joseph-fiennes-join-treasure-island-movie-sony-1237251196/",
-          "published_at": "Wed, 16 Dec 2026 18:00:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cls_676f600e0d",
-      "title_zh": "丹泽尔·华盛顿主演克里斯托弗·麦奎里新片添三将 亚马逊米高梅2027年上映",
-      "title_orig": "Denzel Washington Thriller From Christopher McQuarrie Adds 3 to Cast at Amazon MGM (Exclusive)",
-      "summary_zh": "克里斯托弗·麦奎里执导的丹泽尔·华盛顿惊悚片新增格雷格·塔赞·戴维斯、路易斯·坎塞尔米、塔米·布兰查德，定档2027年10月1日北美上映。",
-      "key_points": [
-        "丹泽尔·华盛顿领衔主演",
-        "克里斯托弗·麦奎里编导",
-        "三位实力派演员加盟",
-        "亚马逊米高梅与联美联合出品",
-        "2027年10月1日上映"
-      ],
-      "category": "industry",
-      "importance": "A",
-      "published_at": "Wed, 16 Dec 2026 18:15:00 +0000",
-      "movie_entities": [
-        "Untitled Denzel Washington Thriller"
+        "奥德赛",
+        "The Invite"
       ],
       "sources": [
         {
           "name": "The Hollywood Reporter",
-          "title": "Denzel Washington Thriller From Christopher McQuarrie Adds 3 to Cast at Amazon MGM (Exclusive)",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/denzel-washington-christopher-mcquarrie-casting-amazon-mgm-1236778025/",
-          "published_at": "Wed, 16 Dec 2026 18:15:00 +0000"
+          "title": "‘The Odyssey,’ ‘The Invite’ Top Nominations for London Critics’ Circle Film Awards",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/the-odyssey-the-invite-london-critics-circle-film-awards-1236779131/",
+          "published_at": "Thu, 17 Dec 2026 12:00:00 +0000"
         }
       ]
     },
     {
-      "id": "cls_88b42ae8a2",
-      "title_zh": "塞巴斯蒂安·斯坦将饰演泽连斯基 克雷格·吉莱斯皮执导传记片",
-      "title_orig": "Sebastian Stan, Craig Gillespie Tackling Volodymyr Zelenskyy Movie (Exclusive)",
-      "summary_zh": "塞巴斯蒂安·斯坦将主演泽连斯基传记片，由《我，托尼娅》导演克雷格·吉莱斯皮执导，改编自《表演者》一书，索尼影业退出后项目正在寻找新买家。",
+      "id": "cls_c1005f8fdd",
+      "title_zh": "Netflix节前购得《Affairs of State》，麦康纳与派克分饰美国总统与英国首相",
+      "title_orig": "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package 'Affairs Of State' That Netflix Lands Before The Holiday Break",
+      "summary_zh": "Netflix在假期前拿下浪漫喜剧打包项目《Affairs of State》，马修·麦康纳与罗莎蒙德·派克将分饰美国总统与英国首相，艾玛·霍莉·琼斯执导。",
       "key_points": [
-        "塞巴斯蒂安·斯坦饰演泽连斯基",
-        "克雷格·吉莱斯皮执导",
-        "改编自《时代》记者西蒙·舒斯特著作《表演者》",
-        "索尼影业放弃项目，CAA正在打包推销",
-        "聚焦泽连斯基从喜剧演员到总统及战争初期"
+        "Netflix在节日假期前购得浪漫喜剧打包项目《Affairs of State》",
+        "马修·麦康纳饰演美国总统（自由世界领袖），罗莎蒙德·派克饰演英国首相",
+        "艾玛·霍莉·琼斯执导，剧本出自前奥巴马政府成员之手"
       ],
       "category": "industry",
-      "importance": "A",
-      "published_at": "Wed, 16 Dec 2026 18:46:35 +0000",
+      "importance": "B",
+      "published_at": "Thu, 17 Dec 2026 18:15:00 +0000",
       "movie_entities": [
-        "Volodymyr Zelenskyy Movie",
-        "The Showman"
-      ],
-      "sources": [
-        {
-          "name": "The Hollywood Reporter",
-          "title": "Sebastian Stan, Craig Gillespie Tackling Volodymyr Zelenskyy Movie (Exclusive)",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/sebastian-stan-volodymyr-zelenskyy-movie-1236777875/",
-          "published_at": "Wed, 16 Dec 2026 18:46:35 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cls_7342271595",
-      "title_zh": "莱昂纳多·迪卡普里奥旁白 安吉丽娜·朱莉监制 酋长拉奥尼纪录片",
-      "title_orig": "Leonardo DiCaprio & Angelina Jolie On Board Doc About Chief Raoni",
-      "summary_zh": "莱昂纳多·迪卡普里奥担任旁白、安吉丽娜·朱莉担任执行制片，纪录片《拉奥尼——森林之声》讲述已故亚马逊原住民领袖拉奥尼酋长一生。",
-      "key_points": [
-        "迪卡普里奥旁白，朱莉监制",
-        "首部获拉奥尼生前授权的大型纪录片",
-        "聚焦亚马逊原住民领袖环保斗争",
-        "拉奥尼酋长于昨日去世"
-      ],
-      "category": "industry",
-      "importance": "A",
-      "published_at": "Wed, 16 Dec 2026 17:45:28 +0000",
-      "movie_entities": [
-        "Raoni – Voice of the Forest"
+        "Affairs of State"
       ],
       "sources": [
         {
           "name": "Deadline Film",
-          "title": "Leonardo DiCaprio & Angelina Jolie On Board Doc About Chief Raoni",
-          "url": "https://deadline.com/2026/12/chief-raoni-doc-narrated-leonardo-dicaprio-angelina-jolie-1237252235/",
-          "published_at": "Wed, 16 Dec 2026 17:45:28 +0000"
+          "title": "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State’ That Netflix Lands Before The Holiday Break",
+          "url": "https://deadline.com/2026/12/matthew-mcconaughey-rosamund-pike-affairs-of-state-1237252944/",
+          "published_at": "Thu, 17 Dec 2026 18:15:00 +0000"
         }
       ]
     },
     {
-      "id": "cls_71ef13de77",
-      "title_zh": "亚当·斯科特为《星球大战：星际战机》配音机器人拉切特",
-      "title_orig": "Adam Scott To Voice Droid Ratchet In ‘Star Wars: Starfighter’",
-      "summary_zh": "四届艾美奖提名得主亚当·斯科特将为《星球大战：星际战机》中瑞安·高斯林角色的机器人搭档拉切特配音，肖恩·利维执导。",
+      "id": "cls_c5dc35cef4",
+      "title_zh": "圣丹斯首届博尔德电影节选定《Saturn Return》为闭幕片",
+      "title_orig": "Sundance Sets Greg Kwedar's 'Saturn Return' As 2027 Closing Night Film For Debut Boulder Fest",
+      "summary_zh": "圣丹斯电影节首次移师博尔德举行，选定《Sing Sing》导演格雷格·奎达新作《Saturn Return》为闭幕之夜影片，将于2027年1月29日全球首映。",
       "key_points": [
-        "亚当·斯科特配音机器人拉切特",
-        "瑞安·高斯林主演",
-        "肖恩·利维执导",
-        "迪士尼推出新星战衍生作"
+        "圣丹斯首次移师博尔德，距开幕还有一个月，电影节为期11天",
+        "《Sing Sing》导演格雷格·奎达的《Saturn Return》定为闭幕片",
+        "影片将在Premieres单元于1月29日晚8点在科罗拉多大学Macky礼堂进行世界首映"
       ],
       "category": "industry",
-      "importance": "A",
-      "published_at": "Wed, 16 Dec 2026 19:15:00 +0000",
+      "importance": "B",
+      "published_at": "Thu, 17 Dec 2026 17:00:00 +0000",
       "movie_entities": [
-        "Star Wars: Starfighter"
+        "Saturn Return",
+        "Sing Sing"
       ],
       "sources": [
         {
           "name": "Deadline Film",
-          "title": "Adam Scott To Voice Droid Ratchet In ‘Star Wars: Starfighter’",
-          "url": "https://deadline.com/2026/12/star-wars-starfighter-adam-scott-cast-1237252473/",
-          "published_at": "Wed, 16 Dec 2026 19:15:00 +0000"
+          "title": "Sundance Sets Greg Kwedar’s ‘Saturn Return’ As 2027 Closing Night Film For Debut Boulder Fest",
+          "url": "https://deadline.com/2026/12/sundance-sets-greg-kwedar-saturn-return-closing-night-film-1237252863/",
+          "published_at": "Thu, 17 Dec 2026 17:00:00 +0000"
         }
       ]
     },
     {
-      "id": "cls_0a1e4cffcc",
-      "title_zh": "Canal+抨击法国政府增税 11亿美元电影交易面临风险",
-      "title_orig": "Canal+ Blasts French Government Over Tax Hike, Putting $1.1 Billion Cinema Deal at Risk",
-      "summary_zh": "法国付费电视巨头Canal+因政府将付费电视增值税从10%提高至20%，每年将增加2亿欧元成本，威胁到其与法国电影行业达成的11亿美元里程碑式协议。",
+      "id": "cls_dc0190e321",
+      "title_zh": "Neon购得恐怖游戏《Outlast》全球电影改编权",
+      "title_orig": "'Outlast' Movie From Neon Based On Horror Video Game Series In Works",
+      "summary_zh": "Neon拿下生存恐怖游戏《Outlast》的全球电影改编权并将参与制作，与刚凭《生化危机》改编电影收获超4.25亿美元票房的制作人罗伊·李联手。",
       "key_points": [
-        "法国政府恢复措施将付费电视增值税翻倍至20%",
-        "Canal+每年将额外承担2亿欧元（约2.3亿美元）税负",
-        "该税收变化可能破坏Canal+与法国电影行业的11亿美元合作协议",
-        "Canal+准备与政府对抗以维护协议"
+        "Neon购得《Outlast》全球版权并将制作电影改编版",
+        "原作为加拿大独立工作室Red Barrels开发的全球知名生存恐怖游戏系列",
+        "将与Vertigo Entertainment的罗伊·李联合制作，其制片的扎克·克雷格版《生化危机》全球票房超4.25亿美元"
       ],
       "category": "industry",
-      "importance": "A",
-      "published_at": "Wed, 16 Dec 2026 11:28:28 +0000",
+      "importance": "B",
+      "published_at": "Thu, 17 Dec 2026 17:55:00 +0000",
+      "movie_entities": [
+        "Outlast",
+        "生化危机"
+      ],
+      "sources": [
+        {
+          "name": "Deadline Film",
+          "title": "‘Outlast’ Movie From Neon Based On Horror Video Game Series In Works",
+          "url": "https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/",
+          "published_at": "Thu, 17 Dec 2026 17:55:00 +0000"
+        }
+      ]
+    },
+    {
+      "id": "cls_9a61d9938f",
+      "title_zh": "新海诚新作《Window Between Us》首曝先导，2027年日本上映",
+      "title_orig": "'Window Between Us' First Look: 'Your Name' Director Makoto Shinkai Unveils Next Anime Film",
+      "summary_zh": "《你的名字。》导演新海诚公布下一部动画电影《Window Between Us》首批物料，东宝定于2027年在日本院线上映，北美发行由Crunchyroll运作中。",
+      "key_points": [
+        "新海诚继《你的名字。》之后的新作《Window Between Us》首曝先导内容",
+        "东宝将于2027年在日本院线发行",
+        "北美发行由Crunchyroll负责，上映计划筹备中"
+      ],
+      "category": "news",
+      "importance": "B",
+      "published_at": "Thu, 17 Dec 2026 05:00:00 +0000",
+      "movie_entities": [
+        "Window Between Us",
+        "你的名字。"
+      ],
+      "sources": [
+        {
+          "name": "IndieWire",
+          "title": "‘Window Between Us’ First Look: ‘Your Name’ Director Makoto Shinkai Unveils Next Anime Film",
+          "url": "https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176/",
+          "published_at": "Thu, 17 Dec 2026 05:00:00 +0000"
+        }
+      ]
+    },
+    {
+      "id": "cls_2f8a627952",
+      "title_zh": "动荡时局下，好莱坞资产收购转向'精准手术式'策略",
+      "title_orig": "Surgical Strikes: Hollywood Gets Strategic About Shopping for Assets in Turbulent Times",
+      "summary_zh": "2026年好莱坞各大制片厂均经历变革性交易——从迪士尼收购NFL Network到Skydance整合派拉蒙与华纳兄弟探索——行业并购正趋于精准化、战略化。",
+      "key_points": [
+        "2026年好莱坞所有主要制片厂均参与变革性交易",
+        "迪士尼收购NFL Network；派拉蒙与华纳兄弟探索在Skydance旗下走到一起",
+        "NBCUniversal将有线网络剥离为Versant Media，现准备从母公司康卡斯特的有线宽带业务中分拆"
+      ],
+      "category": "industry",
+      "importance": "B",
+      "published_at": "Thu, 17 Dec 2026 16:30:00 +0000",
       "movie_entities": [],
       "sources": [
         {
           "name": "Variety Film",
-          "title": "Canal+ Blasts French Government Over Tax Hike, Putting $1.1 Billion Cinema Deal at Risk",
-          "url": "https://variety.com/2026/film/global/canal-blasts-french-government-tax-hike-putting-cinema-deal-1236976402/",
-          "published_at": "Wed, 16 Dec 2026 11:28:28 +0000"
+          "title": "Surgical Strikes: Hollywood Gets Strategic About Shopping for Assets in Turbulent Times",
+          "url": "https://variety.com/2026/tv/news/cinerama-dome-dealmakers-variety-surgical-strategic-assets-1236977481/",
+          "published_at": "Thu, 17 Dec 2026 16:30:00 +0000"
         }
       ]
     },
     {
-      "id": "cls_4f9bdee18e",
-      "title_zh": "费莉希缇·琼斯加盟克里斯·普拉特主演的《旅行者》派拉蒙科幻冒险片",
-      "title_orig": "Felicity Jones Joins Chris Pratt In ‘The Traveler’ Adaptation At Paramount",
-      "summary_zh": "费莉希缇·琼斯洽谈加盟派拉蒙科幻冒险片《旅行者》，与克里斯·普拉特合作，由扎克·利波夫斯基和亚当·斯坦执导。",
+      "id": "cls_cb60bef022",
+      "title_zh": "制片人艾玛·沃茨与派拉蒙影业签订首看协议",
+      "title_orig": "Emma Watts Signs First-Look Producing Deal With Paramount Pictures",
+      "summary_zh": "资深电影高管、《Ebenezer》制片人艾玛·沃茨与派拉蒙影业签订首看协议，其公司Wattsco将为该厂牌开发制作故事片。",
       "key_points": [
-        "费莉希缇·琼斯进入最终谈判加盟《旅行者》",
-        "克里斯·普拉特领衔主演",
-        "改编自约瑟夫·埃克特同名小说",
-        "扎克·利波夫斯基和亚当·斯坦执导"
+        "艾玛·沃茨旗下Wattsco与派拉蒙签订首看协议，为该厂牌开发并制作故事片",
+        "此前她为派拉蒙制片的约翰尼·德普主演《Ebenezer》全球票房已超1.45亿美元"
       ],
       "category": "industry",
-      "importance": "B",
-      "published_at": "Wed, 16 Dec 2026 19:30:00 +0000",
+      "importance": "C",
+      "published_at": "Thu, 17 Dec 2026 17:30:40 +0000",
       "movie_entities": [
-        "The Traveler"
+        "Ebenezer"
       ],
       "sources": [
         {
           "name": "Deadline Film",
-          "title": "Felicity Jones Joins Chris Pratt In ‘The Traveler’ Adaptation At Paramount",
-          "url": "https://deadline.com/2026/12/felicity-jones-chris-pratt-the-traveler-1237251279/",
-          "published_at": "Wed, 16 Dec 2026 19:30:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cls_9d42322962",
-      "title_zh": "比桑·奥达加沙纪录片《讲述者》获Dogwoof代理 将角逐圣丹斯电影节",
-      "title_orig": "Bisan Owda’s Sundance Gaza Doc ‘The Storyteller’ Boarded by Dogwoof (EXCLUSIVE)",
-      "summary_zh": "巴勒斯坦记者比桑·奥达执导的加沙纪录片《讲述者》被Dogwoof买下全球销售权，将于圣丹斯电影节世界纪录片单元展映。",
-      "key_points": [
-        "Dogwoof获得全球销售代理权",
-        "圣丹斯电影节世界纪录片单元入选",
-        "巴勒斯坦记者比桑·奥达导演处女作",
-        "聚焦加沙地带军事行动"
-      ],
-      "category": "industry",
-      "importance": "B",
-      "published_at": "Wed, 16 Dec 2026 17:00:13 +0000",
-      "movie_entities": [
-        "The Storyteller"
-      ],
-      "sources": [
-        {
-          "name": "Variety Film",
-          "title": "Bisan Owda’s Sundance Gaza Doc ‘The Storyteller’ Boarded by Dogwoof (EXCLUSIVE)",
-          "url": "https://variety.com/2026/film/global/bisan-owda-sundance-gaza-doc-the-storyteller-dogwoof-1236976672/",
-          "published_at": "Wed, 16 Dec 2026 17:00:13 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cls_85ccddbdd9",
-      "title_zh": "焦点影业携手阿尼什·查甘蒂新作《公民》 希梅什·帕特尔等洽谈主演",
-      "title_orig": "Focus Features Boards Aneesh Chaganty’s Next Film ‘Citizen’ With Himesh Patel, Adria Arjona And John Cho In Talks To Star; Proximity Media And Search Party Producing",
-      "summary_zh": "焦点影业合作近距离媒体出品阿尼什·查甘蒂执导新片《公民》，希梅什·帕特尔、阿德莉亚·阿霍纳、约翰·赵洽谈主演，查甘蒂与塞夫·奥哈尼安共同编剧。",
-      "key_points": [
-        "焦点影业与近距离媒体联合出品",
-        "《搜寻》导演阿尼什·查甘蒂执导",
-        "三位演员洽谈主演",
-        "剧情细节保密"
-      ],
-      "category": "industry",
-      "importance": "B",
-      "published_at": "Wed, 16 Dec 2026 17:45:00 +0000",
-      "movie_entities": [
-        "Citizen"
-      ],
-      "sources": [
-        {
-          "name": "Deadline Film",
-          "title": "Focus Features Boards Aneesh Chaganty’s Next Film ‘Citizen’ With Himesh Patel, Adria Arjona And John Cho In Talks To Star; Proximity Media And Search Party Producing",
-          "url": "https://deadline.com/2026/12/citizen-himesh-patel-adria-arjona-john-cho-proximity-media-1237251234/",
-          "published_at": "Wed, 16 Dec 2026 17:45:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cls_59ff5f0f95",
-      "title_zh": "吉尔莫·德尔·托罗《科学怪人》导演剪辑版确定明年元旦上线Netflix",
-      "title_orig": "Guillermo del Toro’s ‘Frankenstein’ Officially Returns With New Director’s Cut",
-      "summary_zh": "吉尔莫·德尔·托罗执导的《科学怪人》将于2027年1月1日在Netflix推出“重生剪辑版”，片长158分钟，增加约8分钟画面并包含导演评论音轨。",
-      "key_points": [
-        "Netflix将于2027年1月1日上线《科学怪人：重生剪辑版》",
-        "新版本时长158分钟，恢复约8分钟被删减画面",
-        "包含德尔·托罗导演评论音轨",
-        "新增画面涉及维克多弟弟威廉、伊丽莎白及母亲的戏份"
-      ],
-      "category": "release",
-      "importance": "B",
-      "published_at": "Wed, 16 Dec 2026 16:22:57 GMT",
-      "movie_entities": [
-        "科学怪人"
-      ],
-      "sources": [
-        {
-          "name": "Collider Movies",
-          "title": "Guillermo del Toro’s ‘Frankenstein’ Officially Returns With New Director’s Cut",
-          "url": "https://collider.com/guillermo-del-toro-frankenstein-reborn-cut-netflix-release-date-january-2027/",
-          "published_at": "Wed, 16 Dec 2026 16:22:57 GMT"
-        }
-      ]
-    },
-    {
-      "id": "cls_f9ad187380",
-      "title_zh": "鹿特丹国际电影节公布2027年片单 蒂姆·海德克黑色喜剧《浣熊》入围竞赛",
-      "title_orig": "Rotterdam International Film Festival Unveils 2027 Lineup Featuring Tim Heidecker Dark Comedy ‘Raccoon’ In Competition",
-      "summary_zh": "第56届鹿特丹国际电影节将于2027年1月28日至2月7日举行，公布老虎、大银幕及老虎短片竞赛单元片单，蒂姆·海德克执导的黑色喜剧《浣熊》入围主竞赛。",
-      "key_points": [
-        "电影节举办日期：2027年1月28日至2月7日",
-        "设老虎、大银幕、老虎短片三大竞赛单元",
-        "蒂姆·海德克新作《浣熊》入围老虎竞赛",
-        "艺术总监强调探索电影未来的核心议题"
-      ],
-      "category": "industry",
-      "importance": "B",
-      "published_at": "Wed, 16 Dec 2026 10:01:43 +0000",
-      "movie_entities": [
-        "浣熊"
-      ],
-      "sources": [
-        {
-          "name": "Deadline Film",
-          "title": "Rotterdam International Film Festival Unveils 2027 Lineup Featuring Tim Heidecker Dark Comedy ‘Raccoon’ In Competition",
-          "url": "https://deadline.com/2026/12/rotterdam-international-film-festival-2027-lineup-1237251906/",
-          "published_at": "Wed, 16 Dec 2026 10:01:43 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cls_6cd0dd8765",
-      "title_zh": "凡妮莎·帕拉迪丝主演《为爱而死》北美版权售出 将于柏林电影节全球首映",
-      "title_orig": "‘Dying to Love,’ Starring Vanessa Paradis, Sells to North America Ahead of Berlinale Premiere (EXCLUSIVE)",
-      "summary_zh": "凡妮莎·帕拉迪丝主演的《为爱而死》北美版权被Altered Innocence买下，将于柏林电影节全景单元开幕片首映，2027年夏季北美上映。",
-      "key_points": [
-        "Altered Innocence获得北美发行权",
-        "柏林电影节全景单元开幕片",
-        "2027年夏季北美院线上映",
-        "凡妮莎·帕拉迪丝主演"
-      ],
-      "category": "industry",
-      "importance": "C",
-      "published_at": "Wed, 16 Dec 2026 19:05:33 +0000",
-      "movie_entities": [
-        "Dying to Love"
-      ],
-      "sources": [
-        {
-          "name": "Variety Film",
-          "title": "‘Dying to Love,’ Starring Vanessa Paradis, Sells to North America Ahead of Berlinale Premiere (EXCLUSIVE)",
-          "url": "https://variety.com/2026/film/global/dying-to-love-vanessa-paradis-north-america-berlinale-1236976899/",
-          "published_at": "Wed, 16 Dec 2026 19:05:33 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cls_2c39648bae",
-      "title_zh": "《我仍在此》主演塞尔顿·梅洛执导新片《事物的时间》 搭档玛丽亚·阿尔切",
-      "title_orig": "‘I’m Still Here’ Star Selton Mello to Direct ‘El Tiempo de las Cosas,’ Starring Alongside ‘Puan’ Co-Director Maria Alché (EXCLUSIVE)",
-      "summary_zh": "奥斯卡获奖影片《我仍在此》主演塞尔顿·梅洛将执导第四部长片《事物的时间》，在布宜诺斯艾利斯拍摄，并与阿根廷导演玛丽亚·阿尔切合作演出。",
-      "key_points": [
-        "塞尔顿·梅洛转型导演",
-        "新片《事物的时间》在布宜诺斯艾利斯拍摄",
-        "与《普安》联合导演玛丽亚·阿尔切合作",
-        "梅洛凭《我仍在此》获奥斯卡最佳国际影片"
-      ],
-      "category": "industry",
-      "importance": "C",
-      "published_at": "Wed, 16 Dec 2026 20:02:13 +0000",
-      "movie_entities": [
-        "El Tiempo de las Cosas",
-        "I'm Still Here"
-      ],
-      "sources": [
-        {
-          "name": "Variety Film",
-          "title": "‘I’m Still Here’ Star Selton Mello to Direct ‘El Tiempo de las Cosas,’ Starring Alongside ‘Puan’ Co-Director Maria Alché (EXCLUSIVE)",
-          "url": "https://variety.com/2026/film/global/im-still-here-selton-mello-tiempo-de-las-cosas-maria-alche-1236976573/",
-          "published_at": "Wed, 16 Dec 2026 20:02:13 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cls_d596546883",
-      "title_zh": "乔什·哈奈特加盟黑名单惊悚片《寻觅者》",
-      "title_orig": "Josh Hartnett Joins Black Bear Thriller ‘Seeker’",
-      "summary_zh": "乔什·哈奈特加入2026年黑名单剧本《寻觅者》演员阵容，这是一部由哈默斯通工作室等出品的黑色幽默惊悚片。",
-      "key_points": [
-        "乔什·哈奈特确认出演",
-        "改编自2026年黑名单剧本",
-        "哈默斯通工作室等联合出品",
-        "黑色幽默惊悚片风格"
-      ],
-      "category": "industry",
-      "importance": "C",
-      "published_at": "Wed, 16 Dec 2026 17:30:00 +0000",
-      "movie_entities": [
-        "Seeker"
-      ],
-      "sources": [
-        {
-          "name": "Deadline Film",
-          "title": "Josh Hartnett Joins Black Bear Thriller ‘Seeker’",
-          "url": "https://deadline.com/2026/12/josh-hartnett-joins-seeker-thriller-black-bear-1237251293/",
-          "published_at": "Wed, 16 Dec 2026 17:30:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cls_c12735c868",
-      "title_zh": "哥伦比亚获选2027年安锡动画电影节主宾国",
-      "title_orig": "Colombia Named Country of Honor for 2027 Annecy Animation Festival",
-      "summary_zh": "哥伦比亚将作为2027年安锡国际动画电影节主宾国，展示其新兴动画人才和不断增长的制作产业。",
-      "key_points": [
-        "哥伦比亚成为2027年安锡动画节主宾国",
-        "将在MIFA市场展示动画产业",
-        "推广新兴动画人才",
-        "南美动画产业国际化进程"
-      ],
-      "category": "industry",
-      "importance": "C",
-      "published_at": "Wed, 16 Dec 2026 18:02:37 +0000",
-      "movie_entities": [],
-      "sources": [
-        {
-          "name": "The Hollywood Reporter",
-          "title": "Colombia Named Country of Honor for 2027 Annecy Animation Festival",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/colombia-2027-annecy-animation-festival-1236778336/",
-          "published_at": "Wed, 16 Dec 2026 18:02:37 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cls_8fe8447885",
-      "title_zh": "《给我点糖》影评：塔拉吉·P·汉森演绎信仰、家庭与面粉的温情喜剧",
-      "title_orig": "‘Give Me Some Sugah’ Review: Taraji P. Henson’s Personality Powers a Netflix Confection of Faith, Family and Flour",
-      "summary_zh": "泰勒·派瑞制作的Netflix原创电影《给我点糖》以芝加哥真实面包店为背景，塔拉吉·P·汉森饰演创始人莱诺尔·林赛，展现其招牌山核桃薯片饼干走红的故事。",
-      "key_points": [
-        "电影基于真实芝加哥面包店Give Me Some Sugah改编",
-        "塔拉吉·P·汉森饰演创始人莱诺尔·林赛",
-        "影片融合信仰、家庭与美食元素",
-        "招牌山核桃薯片饼干因咸甜平衡走红网络"
-      ],
-      "category": "review",
-      "importance": "C",
-      "published_at": "Wed, 16 Dec 2026 13:56:16 +0000",
-      "movie_entities": [
-        "给我点糖"
-      ],
-      "sources": [
-        {
-          "name": "Variety Film",
-          "title": "‘Give Me Some Sugah’ Review: Taraji P. Henson’s Personality Powers a Netflix Confection of Faith, Family and Flour",
-          "url": "https://variety.com/2026/film/reviews/give-me-some-sugah-review-taraji-p-henson-1236976427/",
-          "published_at": "Wed, 16 Dec 2026 13:56:16 +0000"
+          "title": "Emma Watts Signs First-Look Producing Deal With Paramount Pictures",
+          "url": "https://deadline.com/2026/12/paramount-emma-watts-producing-deal-1237253248/",
+          "published_at": "Thu, 17 Dec 2026 17:30:40 +0000"
         }
       ]
     }
   ],
   "box_overview": {
-    "nation_box": "4892.1万",
-    "show_count_desc": "35.1万",
-    "view_count_desc": "89.3万",
-    "updated_at": "2026-12-17T05:36:28+08:00"
+    "nation_box": "5769.3万",
+    "show_count_desc": "35.2万",
+    "view_count_desc": "111.9万",
+    "updated_at": "2026-12-18T02:16:53+08:00"
   },
   "maoyan_top": [
     {
-      "id": 2325,
+      "id": 2412,
       "platform": "maoyan",
       "movie_id": "1474442",
       "title": "复仇者联盟5",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 4734.67,
-      "box_total_wan": 30900.0,
-      "box_total_desc": "3.09亿",
-      "box_rate": "96.7%",
-      "show_rate": "74.6%",
+      "box_today_wan": 5558.61,
+      "box_total_wan": 41300.0,
+      "box_total_desc": "4.13亿",
+      "box_rate": "96.3%",
+      "show_rate": "73.1%",
       "rank": 1,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "4734.67万",
-        "release_info": "上映2天",
-        "avg_seat_view": "2.3%"
+        "today_box": "5558.61万",
+        "release_info": "上映3天",
+        "avg_seat_view": "2.9%"
       }
     },
     {
-      "id": 2326,
+      "id": 2413,
       "platform": "maoyan",
       "movie_id": "1873759",
       "title": "王俊凯“当·潮汐漫溢”演唱会",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 53.08,
-      "box_total_wan": 5461.1,
-      "box_total_desc": "5461.1万",
-      "box_rate": "1.0%",
-      "show_rate": "3.9%",
+      "box_today_wan": 66.02,
+      "box_total_wan": 5575.2,
+      "box_total_desc": "5575.2万",
+      "box_rate": "1.1%",
+      "show_rate": "4.0%",
       "rank": 2,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "53.08万",
-        "release_info": "上映6天",
+        "today_box": "66.02万",
+        "release_info": "上映7天",
+        "avg_seat_view": "1.2%"
+      }
+    },
+    {
+      "id": 2414,
+      "platform": "maoyan",
+      "movie_id": "1855083",
+      "title": "悲惨世界",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 55.82,
+      "box_total_wan": 4975.8,
+      "box_total_desc": "4975.8万",
+      "box_rate": "0.9%",
+      "show_rate": "4.6%",
+      "rank": 3,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "55.82万",
+        "release_info": "上映15天",
         "avg_seat_view": "1.0%"
       }
     },
     {
-      "id": 2327,
-      "platform": "maoyan",
-      "movie_id": "1855083",
-      "title": "悲惨世界",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
-      "rating": 0.0,
-      "rating_count": 0,
-      "box_today_wan": 40.13,
-      "box_total_wan": 4778.7,
-      "box_total_desc": "4778.7万",
-      "box_rate": "0.8%",
-      "show_rate": "4.3%",
-      "rank": 3,
-      "chart_type": "maoyan_boxoffice",
-      "extra": {
-        "today_box": "40.13万",
-        "release_info": "上映14天",
-        "avg_seat_view": "0.7%"
-      }
-    },
-    {
-      "id": 2328,
+      "id": 2415,
       "platform": "maoyan",
       "movie_id": "1552906",
       "title": "神探之痕迹",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 9.55,
+      "box_today_wan": 15.29,
       "box_total_wan": 81800.0,
       "box_total_desc": "8.18亿",
-      "box_rate": "0.1%",
-      "show_rate": "2.5%",
+      "box_rate": "0.2%",
+      "show_rate": "2.6%",
       "rank": 4,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "9.55万",
-        "release_info": "上映78天",
-        "avg_seat_view": "0.3%"
+        "today_box": "15.29万",
+        "release_info": "上映79天",
+        "avg_seat_view": "0.5%"
       }
     },
     {
-      "id": 2329,
+      "id": 2416,
       "platform": "maoyan",
-      "movie_id": "1589333",
-      "title": "泥面人",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "movie_id": "1501820",
+      "title": "师生",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 5.52,
-      "box_total_wan": 6331.8,
-      "box_total_desc": "6331.8万",
-      "box_rate": "0.1%",
-      "show_rate": "1.5%",
+      "box_today_wan": 5.68,
+      "box_total_wan": 9.0,
+      "box_total_desc": "9.0万",
+      "box_rate": "<0.1%",
+      "show_rate": "0.3%",
       "rank": 5,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "5.52万",
-        "release_info": "上映21天",
-        "avg_seat_view": "0.2%"
+        "today_box": "5.68万",
+        "release_info": "上映首日",
+        "avg_seat_view": "1.3%"
       }
     },
     {
-      "id": 2330,
+      "id": 2417,
       "platform": "maoyan",
       "movie_id": "1528132",
       "title": "饥饿游戏：收获日出",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 5.41,
-      "box_total_wan": 8865.0,
-      "box_total_desc": "8865.0万",
-      "box_rate": "0.1%",
+      "box_today_wan": 5.58,
+      "box_total_wan": 8877.7,
+      "box_total_desc": "8877.7万",
+      "box_rate": "<0.1%",
       "show_rate": "0.4%",
       "rank": 6,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "5.41万",
-        "release_info": "上映28天",
+        "today_box": "5.58万",
+        "release_info": "上映29天",
         "avg_seat_view": "0.7%"
       }
     },
     {
-      "id": 2331,
+      "id": 2418,
       "platform": "maoyan",
-      "movie_id": "1246216",
-      "title": "不可逾越",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "movie_id": "1589333",
+      "title": "泥面人",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 4.19,
-      "box_total_wan": 13.3,
-      "box_total_desc": "13.3万",
+      "box_today_wan": 5.39,
+      "box_total_wan": 6351.5,
+      "box_total_desc": "6351.5万",
       "box_rate": "<0.1%",
-      "show_rate": "<0.1%",
+      "show_rate": "1.4%",
       "rank": 7,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "4.19万",
-        "release_info": "",
-        "avg_seat_view": "38.5%"
+        "today_box": "5.39万",
+        "release_info": "上映22天",
+        "avg_seat_view": "0.2%"
       }
     },
     {
-      "id": 2332,
+      "id": 2419,
       "platform": "maoyan",
       "movie_id": "1584189",
       "title": "偷偷藏不住",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 3.87,
-      "box_total_wan": 1321.9,
-      "box_total_desc": "1321.9万",
+      "box_today_wan": 5.15,
+      "box_total_wan": 1348.6,
+      "box_total_desc": "1348.6万",
       "box_rate": "<0.1%",
-      "show_rate": "2.8%",
+      "show_rate": "2.6%",
       "rank": 8,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "3.87万",
-        "release_info": "上映6天",
+        "today_box": "5.15万",
+        "release_info": "上映7天",
         "avg_seat_view": "0.1%"
       }
     },
     {
-      "id": 2333,
+      "id": 2420,
       "platform": "maoyan",
-      "movie_id": "1875806",
-      "title": "雨季诗章",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "movie_id": "1586199",
+      "title": "生化危机：爆发夜",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 3.67,
-      "box_total_wan": 7.0,
-      "box_total_desc": "7.0万",
+      "box_today_wan": 4.45,
+      "box_total_wan": 58900.0,
+      "box_total_desc": "5.89亿",
       "box_rate": "<0.1%",
-      "show_rate": "0.9%",
+      "show_rate": "1.8%",
       "rank": 9,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "3.67万",
-        "release_info": "上映2天",
-        "avg_seat_view": "0.3%"
+        "today_box": "4.45万",
+        "release_info": "上映75天",
+        "avg_seat_view": "0.1%"
       }
     },
     {
-      "id": 2334,
+      "id": 2421,
       "platform": "maoyan",
-      "movie_id": "1604748",
-      "title": "什么意思夫妇",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "movie_id": "1528455",
+      "title": "我的身后是祖国",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 3.27,
-      "box_total_wan": 45800.0,
-      "box_total_desc": "4.58亿",
+      "box_today_wan": 3.82,
+      "box_total_wan": 234.2,
+      "box_total_desc": "234.2万",
       "box_rate": "<0.1%",
-      "show_rate": "1.1%",
+      "show_rate": "<0.1%",
       "rank": 10,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "3.27万",
-        "release_info": "上映78天",
-        "avg_seat_view": "0.2%"
+        "today_box": "3.82万",
+        "release_info": "上映24天",
+        "avg_seat_view": "14.1%"
       }
     }
   ],
   "douban_showing": [
     {
-      "id": 2263,
+      "id": 2350,
       "platform": "douban",
       "movie_id": "36011202",
       "title": "复仇者联盟5",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
-      "rating": 6.3,
-      "rating_count": 62589,
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
+      "rating": 5.9,
+      "rating_count": 95475,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -725,14 +466,14 @@
       }
     },
     {
-      "id": 2264,
+      "id": 2351,
       "platform": "douban",
       "movie_id": "36778103",
       "title": "悲惨世界",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 8.3,
-      "rating_count": 55534,
+      "rating_count": 57482,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -747,14 +488,14 @@
       }
     },
     {
-      "id": 2265,
+      "id": 2352,
       "platform": "douban",
       "movie_id": "37154591",
       "title": "泥面人",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 7.6,
-      "rating_count": 113969,
+      "rating_count": 115547,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -769,14 +510,14 @@
       }
     },
     {
-      "id": 2266,
+      "id": 2353,
       "platform": "douban",
       "movie_id": "35524329",
       "title": "戴高乐之战：淬炼时代",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 7.7,
-      "rating_count": 6288,
+      "rating_count": 6485,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -791,14 +532,14 @@
       }
     },
     {
-      "id": 2267,
+      "id": 2354,
       "platform": "douban",
       "movie_id": "36575404",
       "title": "沧海琴声",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 8.0,
-      "rating_count": 2489,
+      "rating_count": 2608,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -813,14 +554,14 @@
       }
     },
     {
-      "id": 2268,
+      "id": 2355,
       "platform": "douban",
       "movie_id": "36963105",
       "title": "目击者约瑟芬",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 8.3,
-      "rating_count": 11983,
+      "rating_count": 12149,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -835,12 +576,12 @@
       }
     },
     {
-      "id": 2269,
+      "id": 2356,
       "platform": "douban",
-      "movie_id": "37452950",
-      "title": "偷偷藏不住",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "movie_id": "39049133",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 0.0,
       "rating_count": 0,
       "box_today_wan": 0.0,
@@ -851,20 +592,20 @@
       "rank": 7,
       "chart_type": "movie_showing",
       "extra": {
-        "info": "中国大陆 / 剧情 爱情 / 张裕笛 / 朱珞宁 周皓崎",
+        "info": "中国大陆 / 纪录片 音乐 / 王俊凯",
         "release_date": "12.12",
-        "url": "https://movie.douban.com/subject/37452950/"
+        "url": "https://movie.douban.com/subject/39049133/"
       }
     },
     {
-      "id": 2270,
+      "id": 2357,
       "platform": "douban",
-      "movie_id": "36618556",
-      "title": "编个丈夫",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
-      "rating": 7.4,
-      "rating_count": 11490,
+      "movie_id": "35496649",
+      "title": "西游记之真假美猴王",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -873,22 +614,22 @@
       "rank": 8,
       "chart_type": "movie_showing",
       "extra": {
-        "info": "美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德",
+        "info": "中国大陆 / 动画 奇幻 冒险 / 刘炜 / 胡谦 翟巍",
         "release_date": "12.05",
-        "url": "https://movie.douban.com/subject/36618556/"
+        "url": "https://movie.douban.com/subject/35496649/"
       }
     }
   ],
   "douban_weekly": [
     {
-      "id": 2278,
+      "id": 2365,
       "platform": "douban",
       "movie_id": "38643086",
       "title": "一切如你所见",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 8.4,
-      "rating_count": 49854,
+      "rating_count": 50486,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -903,14 +644,14 @@
       }
     },
     {
-      "id": 2279,
+      "id": 2366,
       "platform": "douban",
       "movie_id": "38617828",
       "title": "附带伤亡",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 8.4,
-      "rating_count": 4274,
+      "rating_count": 4362,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -925,14 +666,14 @@
       }
     },
     {
-      "id": 2280,
+      "id": 2367,
       "platform": "douban",
       "movie_id": "37168181",
       "title": "峡湾",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 8.0,
-      "rating_count": 25305,
+      "rating_count": 25776,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -947,14 +688,14 @@
       }
     },
     {
-      "id": 2281,
+      "id": 2368,
       "platform": "douban",
       "movie_id": "37199698",
       "title": "古宅老友记：巴顿庄园鬼上身",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 8.5,
-      "rating_count": 1830,
+      "rating_count": 1904,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -969,14 +710,14 @@
       }
     },
     {
-      "id": 2282,
+      "id": 2369,
       "platform": "douban",
       "movie_id": "37154591",
       "title": "泥面人",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 7.6,
-      "rating_count": 113969,
+      "rating_count": 115547,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -991,14 +732,14 @@
       }
     },
     {
-      "id": 2283,
+      "id": 2370,
       "platform": "douban",
       "movie_id": "37487816",
       "title": "故土",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 7.6,
-      "rating_count": 10817,
+      "rating_count": 11039,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -1013,14 +754,14 @@
       }
     },
     {
-      "id": 2284,
+      "id": 2371,
       "platform": "douban",
       "movie_id": "36618556",
       "title": "编个丈夫",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 7.4,
-      "rating_count": 11490,
+      "rating_count": 11704,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -1035,14 +776,14 @@
       }
     },
     {
-      "id": 2285,
+      "id": 2372,
       "platform": "douban",
       "movie_id": "37305697",
       "title": "蚊子杯：最后一役",
-      "snapshot_date": "2026-12-17",
-      "snapshot_ts": "2026-12-17T05:36:45+08:00",
+      "snapshot_date": "2026-12-18",
+      "snapshot_ts": "2026-12-18T02:17:12+08:00",
       "rating": 7.3,
-      "rating_count": 6910,
+      "rating_count": 7031,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -1065,15 +806,15 @@
     }
   ],
   "stats": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "raw_counts": {
-      "pending": 15,
-      "approved": 5,
-      "rejected": 64,
-      "curated": 21
+      "pending": 28,
+      "approved": 0,
+      "rejected": 26,
+      "curated": 9
     },
-    "raw_total": 105,
-    "clusters_total": 17,
-    "runs_today": 5
+    "raw_total": 63,
+    "clusters_total": 8,
+    "runs_today": 1
   }
 }
