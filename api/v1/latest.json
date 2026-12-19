@@ -1,382 +1,527 @@
 {
   "version": "1",
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T02:08:36+08:00",
-  "edition_url": "https://movie.297281.xyz/archive/2026-12-19.html",
-  "curated_count": 5,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T01:36:59+08:00",
+  "edition_url": "https://movie.297281.xyz/archive/2026-12-20.html",
+  "curated_count": 10,
   "items": [
     {
-      "id": "cls_0414826704",
-      "title_zh": "《复仇者联盟5：毁灭日》开局票房创纪录：北美提前场7500万美元居影史第一，中国内地累计破5亿",
-      "title_orig": "'Avengers: Doomsday' Breaks Box Office Record With $75 Million in Previews, Beating 'Spider-Man: Brand New Day'",
-      "summary_zh": "漫威与迪士尼年度大片《复仇者联盟5：毁灭日》北美周四提前场狂揽7500万美元刷新影史提前场纪录，中国内地累计票房亦突破5亿元，全球开局势不可挡。",
+      "id": "cls_e7fc4ac534",
+      "title_zh": "《复仇者联盟5》开画破纪录，北美单日1.8亿美元，中国累计超7.34亿元",
+      "title_orig": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
+      "summary_zh": "《复仇者联盟5》北美开画首日票房1.8亿美元打破纪录，中国实时票房破5000万，累计超7.34亿元。",
       "key_points": [
-        "北美周四提前场票房达7500万美元，超越7月《蜘蛛侠：崭新一日》创下的7200万美元，刷新影史最高提前场纪录",
-        "中国内地累计票房突破5.00亿元（当前5.74亿），单日票房占比高达94.0%、排片占比70.7%，呈碾压态势",
-        "尽管全球影评口碑创系列新低，观众热情未受影响，商业表现依然强劲"
+        "北美开画首日1.8亿美元，超越《蜘蛛侠：全新一天》的1.68亿美元",
+        "中国实时票房5001.12万元，累计7.34亿元，票房占比89.3%",
+        "由安东尼·罗素与乔·罗素执导，12月16日北美上映"
       ],
       "category": "boxoffice",
       "importance": "S",
-      "published_at": "2026-12-19T02:00:56+08:00",
+      "published_at": "2026-12-20T01:30:10+08:00",
       "movie_entities": [
-        "复仇者联盟5：毁灭日",
-        "蜘蛛侠：崭新一日"
+        "《复仇者联盟5》",
+        "Avengers: Doomsday"
       ],
       "sources": [
         {
-          "name": "电影异动雷达",
-          "title": "【票房破关】《复仇者联盟5》累计票房突破 5.00亿（当前 5.74亿）",
+          "name": "猫眼实时票房大盘",
+          "title": "《复仇者联盟5》实时票房 5001.12万（累计 7.34亿）",
           "url": "https://piaofang.maoyan.com/movie/1474442",
-          "published_at": "2026-12-19T02:00:56+08:00"
+          "published_at": "2026-12-20T01:30:10+08:00"
         },
         {
           "name": "Variety Film",
-          "title": "‘Avengers: Doomsday’ Breaks Box Office Record With $75 Million in Previews, Beating ‘Spider-Man: Brand New Day’",
-          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-record-previews-1236978222/",
-          "published_at": "Fri, 18 Dec 2026 15:55:51 +0000"
+          "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
+          "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
+          "published_at": "Sat, 19 Dec 2026 16:39:13 +0000"
         }
       ]
     },
     {
-      "id": "cls_5448413d6b",
-      "title_zh": "《复仇者联盟5：毁灭日》全球口碑创系列新低，多国影评人齐打差评",
-      "title_orig": "Global Gloomsday: Critics Worldwide Give New 'Avengers' Movie Franchise-Low Review Scores",
-      "summary_zh": "《复仇者联盟5：毁灭日》在中国创下“复联”系列电影史上最低评分，在英国、法国、墨西哥、韩国等市场同样遭遇影评人冷遇。",
+      "id": "cls_74245f5a34",
+      "title_zh": "《沙丘：第三部》中国首映取消，多篇报道聚焦其IMAX格式与制作",
+      "title_orig": "‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled",
+      "summary_zh": "因服装设计师贾奎琳·韦斯特关于达赖喇嘛的言论引发争议，《沙丘：第三部》中国首映取消，同时多篇报道聚焦其IMAX 70mm格式与剪辑制作。",
       "key_points": [
-        "《毁灭日》在中国的评分创下“复仇者联盟”系列历史最低",
-        "英国、法国、墨西哥、韩国等地影评人同样给出低分，全球口碑全面失守",
-        "口碑低迷与影片破纪录的票房开局形成鲜明反差"
+        "中国北京首映（12月21-22日）取消，提前放映已撤档",
+        "争议源于服装设计师贾奎琳·韦斯特关于达赖喇嘛的言论",
+        "IndieWire发布IMAX 70mm观片指南及剪辑师Joe Walker专访"
       ],
-      "category": "review",
+      "category": "industry",
       "importance": "A",
-      "published_at": "Fri, 18 Dec 2026 10:56:15 +0000",
+      "published_at": "Fri, 18 Dec 2026 21:43:51 +0000",
       "movie_entities": [
-        "复仇者联盟5：毁灭日"
-      ],
-      "sources": [
-        {
-          "name": "The Hollywood Reporter",
-          "title": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-global-critics-scores-1236779972/",
-          "published_at": "Fri, 18 Dec 2026 10:56:15 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cls_e9813210c1",
-      "title_zh": "《沙丘3》中国内地超前点映突遭取消，疑与达赖喇嘛造型争议有关",
-      "title_orig": "'Dune: Part Three' China Advance Screenings Canceled Amid Dalai Lama Controversy",
-      "summary_zh": "《沙丘3》原定12月19日至20日在中国内地IMax与Cinity厅的提前点映无解释被取消，外界猜测与服装设计师称蒂莫西·柴勒梅德片中新造型参考达赖喇嘛的争议言论有关。",
-      "key_points": [
-        "原定12月19日至20日的内地高端厅（IMax、Cinity）提前点映被取消，官方未给出任何解释",
-        "此前服装设计师杰奎琳·韦斯特曾表示柴勒梅德在片中的造型灵感来自达赖喇嘛，引发网络争议",
-        "点映取消后，影片在中国市场的正式上映安排是否受影响尚不明朗"
-      ],
-      "category": "release",
-      "importance": "A",
-      "published_at": "Fri, 18 Dec 2026 17:30:18 +0000",
-      "movie_entities": [
-        "沙丘3"
+        "《沙丘：第三部》",
+        "Dune: Part Three"
       ],
       "sources": [
         {
           "name": "Variety Film",
-          "title": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
-          "url": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
-          "published_at": "Fri, 18 Dec 2026 17:30:18 +0000"
+          "title": "‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled",
+          "url": "https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
+          "published_at": "Sat, 19 Dec 2026 08:50:38 +0000"
+        },
+        {
+          "name": "IndieWire",
+          "title": "Do You Really Need to See ‘Dune: Part Three’ in IMAX 70mm?",
+          "url": "https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/",
+          "published_at": "Sat, 19 Dec 2026 16:30:00 +0000"
+        },
+        {
+          "name": "IndieWire",
+          "title": "How Editor Joe Walker Wrangled the Massive ‘Dune: Part Three’ Into Submission",
+          "url": "https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/",
+          "published_at": "Fri, 18 Dec 2026 21:43:51 +0000"
         }
       ]
     },
     {
-      "id": "cls_1465c3c640",
-      "title_zh": "保罗·吉亚玛提将获棕榈泉国际电影节主席奖",
-      "title_orig": "Paul Giamatti to Receive Chairman's Award at Palm Springs International Film Festival (Exclusive)",
-      "summary_zh": "凭《首演》中社区剧院导演一角广受赞誉的保罗·吉亚玛提，将于2027年1月7日获颁棕榈泉国际电影节主席奖。",
+      "id": "cls_9cf626297d",
+      "title_zh": "Skydance与Xbox扩大合作，开发《光环》电影与《魔兽》电视剧",
+      "title_orig": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
+      "summary_zh": "Skydance与Xbox扩大合作，将分别开发基于《光环》的电影和基于《魔兽》的电视剧系列。",
       "key_points": [
-        "颁奖典礼定于2027年1月7日举行，电影节展期为1月7日至18日",
-        "吉亚玛提在《首演》（朱丽安·摩尔、杰西·艾森伯格等主演）中饰演社区剧院导演Jerry，电影节主席称赞其表演兼具气场与精准喜剧节奏",
-        "《首演》已获5项评论家选择奖提名和6项金球奖提名，均包含他的男配角提名",
-        "他下一部作品为汤姆·麦卡锡执导、与保罗·路德合作的《The Statement》；去年该奖得主为亚当·桑德勒"
+        "Skydance与Xbox扩大合作",
+        "开发基于《光环》的电影",
+        "开发基于《魔兽》的电视剧，内容涵盖即时战略游戏与MMO RPG",
+        "Kilter Films的Jonathan Nolan参与"
       ],
-      "category": "awards",
+      "category": "industry",
       "importance": "B",
-      "published_at": "Fri, 18 Dec 2026 17:00:00 +0000",
+      "published_at": "Sat, 19 Dec 2026 01:51:27 +0000",
       "movie_entities": [
-        "The Debut",
-        "The Statement"
+        "《光环》",
+        "《魔兽》"
       ],
       "sources": [
         {
-          "name": "The Hollywood Reporter",
-          "title": "Paul Giamatti to Receive Chairman’s Award at Palm Springs International Film Festival (Exclusive)",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/paul-giamatti-receive-chairmans-award-psiff-2027-1236779437/",
-          "published_at": "Fri, 18 Dec 2026 17:00:00 +0000"
+          "name": "Variety Film",
+          "title": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
+          "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
+          "published_at": "Sat, 19 Dec 2026 01:51:27 +0000"
         }
       ]
     },
     {
-      "id": "cls_f7d42c9636",
-      "title_zh": "《以他人之名》8.5分空降豆瓣一周口碑榜榜首",
-      "title_orig": "",
-      "summary_zh": "《以他人之名》以8.5分（17,488人评价）新上榜并登顶豆瓣一周口碑榜第一。",
+      "id": "cls_8eabe21d30",
+      "title_zh": "《我的英雄学院》宣布制作新剧场版，原著创作者堀越耕平担任总执行制片人",
+      "title_orig": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
+      "summary_zh": "东宝宣布第五部《我的英雄学院》剧场版，故事设定在超级英雄系列完结后，原著创作者堀越耕平担任总执行制片人。",
       "key_points": [
-        "当前豆瓣评分8.5，共17,488人评价",
-        "本周新进豆瓣一周口碑榜前五，直接登顶榜首"
+        "第五部剧场版为原创故事",
+        "设定在系列完结后",
+        "堀越耕平担任总执行制片人",
+        "于Jump Festa上公布"
+      ],
+      "category": "industry",
+      "importance": "B",
+      "published_at": "Sat, 19 Dec 2026 09:32:30 +0000",
+      "movie_entities": [
+        "《我的英雄学院》"
+      ],
+      "sources": [
+        {
+          "name": "Variety Film",
+          "title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
+          "url": "https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/",
+          "published_at": "Sat, 19 Dec 2026 09:32:30 +0000"
+        }
+      ]
+    },
+    {
+      "id": "cls_c44cae50ce",
+      "title_zh": "首部全AI长片《众神不赠礼物》将于1月22日北美院线上映",
+      "title_orig": "Gossip Goblin AI Film ‘Gods Don’t Give Gifts’ Preps For Historic Theatrical Bow With Fan Site, Foreign Pre-Sales, Early Screenings",
+      "summary_zh": "被誉为首部获得中规模院线发行的全AI长片，《众神不赠礼物》将于1月22日在美国数百家影院上映。",
+      "key_points": [
+        "1月22日北美多家影院上映",
+        "首部全AI长片获得中等规模院线发行",
+        "配有粉丝网站、海外预售和提前放映"
+      ],
+      "category": "release",
+      "importance": "B",
+      "published_at": "Fri, 18 Dec 2026 20:12:26 +0000",
+      "movie_entities": [
+        "《众神不赠礼物》",
+        "Gods Don't Give Gifts"
+      ],
+      "sources": [
+        {
+          "name": "Deadline Film",
+          "title": "Gossip Goblin AI Film ‘Gods Don’t Give Gifts’ Preps For Historic Theatrical Bow With Fan Site, Foreign Pre-Sales, Early Screenings",
+          "url": "https://deadline.com/2026/12/gossip-goblin-ai-film-gods-dont-give-gifts-screenings-1237254240/",
+          "published_at": "Fri, 18 Dec 2026 20:12:26 +0000"
+        }
+      ]
+    },
+    {
+      "id": "cls_3320fc3c0c",
+      "title_zh": "《守望：美国的核使命》影评：一部紧张的核威慑幕后纪录片",
+      "title_orig": "‘The Watch: America’s Nuclear Mission’ Review: A Bracing Documentary Looks Behind the Curtain of America’s Nuclear Deterrence",
+      "summary_zh": "亚马逊Prime Video六集纪录片《守望：美国的核使命》以军事严谨视角审视美国核武库，引人深思。",
+      "key_points": [
+        "六集纪录片，现已在Amazon Prime Video上线",
+        "聚焦美国核威慑与核武库",
+        "以扎实军事视角呈现核武器力量与恐怖"
       ],
       "category": "review",
       "importance": "C",
-      "published_at": "2026-12-19T02:00:56+08:00",
+      "published_at": "Sat, 19 Dec 2026 00:42:18 +0000",
       "movie_entities": [
-        "以他人之名"
+        "《守望：美国的核使命》",
+        "The Watch: America's Nuclear Mission"
       ],
       "sources": [
         {
-          "name": "电影异动雷达",
-          "title": "【口碑新上榜】《以他人之名》登豆瓣一周口碑榜 #1（8.5分）",
-          "url": "https://movie.douban.com/subject/37854570/",
-          "published_at": "2026-12-19T02:00:56+08:00"
+          "name": "Variety Film",
+          "title": "‘The Watch: America’s Nuclear Mission’ Review: A Bracing Documentary Looks Behind the Curtain of America’s Nuclear Deterrence",
+          "url": "https://variety.com/2026/film/reviews/the-watch-americas-nuclear-mission-review-1236979339/",
+          "published_at": "Sat, 19 Dec 2026 00:42:18 +0000"
+        }
+      ]
+    },
+    {
+      "id": "cls_5e5977a592",
+      "title_zh": "恐怖片《Buddy》定档元旦日，独家登陆Shudder",
+      "title_orig": "‘Buddy’ Gets Exclusive Shudder Release On New Year’s Day",
+      "summary_zh": "独立恐怖片《Buddy》将于2027年1月1日独家登陆Shudder，此前曾在2026年圣丹斯电影节首映。",
+      "key_points": [
+        "2027年1月1日独家登陆Shudder",
+        "Roadside Attractions/Saban Films出品",
+        "导演兼编剧Casper Kelly",
+        "2026年圣丹斯电影节首映"
+      ],
+      "category": "release",
+      "importance": "C",
+      "published_at": "Fri, 18 Dec 2026 22:07:57 +0000",
+      "movie_entities": [
+        "《Buddy》"
+      ],
+      "sources": [
+        {
+          "name": "Deadline Film",
+          "title": "‘Buddy’ Gets Exclusive Shudder Release On New Year’s Day",
+          "url": "https://deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723/",
+          "published_at": "Fri, 18 Dec 2026 22:07:57 +0000"
+        }
+      ]
+    },
+    {
+      "id": "cls_a294d8bf38",
+      "title_zh": "瓜达尼诺谈《更大的水花》导演剪辑版、AI电影制作与《猎杀之后》影评",
+      "title_orig": "Luca Guadagnino on ‘Bigger Splash’ Director’s Cut, Why AI in Filmmaking Creates ‘a Missed Opportunity,’ and Surviving ‘After the Hunt’ Reviews",
+      "summary_zh": "卢卡·瓜达尼诺接受IndieWire专访，谈及《更大的水花》导演剪辑版、AI电影制作及其电影《猎杀之后》的评价。",
+      "key_points": [
+        "讨论《Artificial》中被删内容",
+        "认为AI在电影制作中是“错失的机会”",
+        "谈及与亚马逊关系及《After the Hunt》评价"
+      ],
+      "category": "review",
+      "importance": "C",
+      "published_at": "Fri, 18 Dec 2026 18:46:33 +0000",
+      "movie_entities": [
+        "《更大的水花》",
+        "《猎杀之后》"
+      ],
+      "sources": [
+        {
+          "name": "IndieWire",
+          "title": "Luca Guadagnino on ‘Bigger Splash’ Director’s Cut, Why AI in Filmmaking Creates ‘a Missed Opportunity,’ and Surviving ‘After the Hunt’ Reviews",
+          "url": "https://www.indiewire.com/features/interviews/luca-guadagnino-ai-bigger-splash-directors-cut-artificial-1235238075/",
+          "published_at": "Fri, 18 Dec 2026 18:46:33 +0000"
+        }
+      ]
+    },
+    {
+      "id": "cls_fd702e52d1",
+      "title_zh": "《你你你你你你你》剧本公开，获七项独立精神奖提名",
+      "title_orig": "Read the Screenplay for ‘Your Mother Your Mother Your Mother,’ Which Leads This Year’s Indie Spirit Noms",
+      "summary_zh": "巴萨姆·塔里克执导的《你你你你你你你》剧本公开，该片获七项2027年独立精神奖提名，领跑本届。",
+      "key_points": [
+        "获七项独立精神奖提名",
+        "剧本由IndieWire独家公开",
+        "导演巴萨姆·塔里克"
+      ],
+      "category": "awards",
+      "importance": "C",
+      "published_at": "Fri, 18 Dec 2026 20:00:00 +0000",
+      "movie_entities": [
+        "《你你你你你你你》",
+        "Your Mother Your Mother Your Mother"
+      ],
+      "sources": [
+        {
+          "name": "IndieWire",
+          "title": "Read the Screenplay for ‘Your Mother Your Mother Your Mother,’ Which Leads This Year’s Indie Spirit Noms",
+          "url": "https://www.indiewire.com/features/general/read-your-mother-your-mother-your-mother-screenplay-awards-1235238085/",
+          "published_at": "Fri, 18 Dec 2026 20:00:00 +0000"
+        }
+      ]
+    },
+    {
+      "id": "cls_f55ef7fdc6",
+      "title_zh": "《La Gradiva》导演谈卡萨维茨对即兴表演的影响",
+      "title_orig": "How John Cassavetes Inspired ‘La Gradiva’ Director Marine Atlan’s Approach to Improvisation",
+      "summary_zh": "导演Marine Atlan接受IndieWire专访，谈论卡萨维茨如何影响她对即兴表演的处理方式。",
+      "key_points": [
+        "导演Marine Atlan接受专访",
+        "探讨卡萨维茨对即兴表演的影响",
+        "帮助演员组建高中班级感"
+      ],
+      "category": "review",
+      "importance": "D",
+      "published_at": "Fri, 18 Dec 2026 19:20:20 +0000",
+      "movie_entities": [
+        "《La Gradiva》"
+      ],
+      "sources": [
+        {
+          "name": "IndieWire",
+          "title": "How John Cassavetes Inspired ‘La Gradiva’ Director Marine Atlan’s Approach to Improvisation",
+          "url": "https://www.indiewire.com/features/interviews/la-gradiva-director-marine-atlan-cassavetes-influence-1235237842/",
+          "published_at": "Fri, 18 Dec 2026 19:20:20 +0000"
         }
       ]
     }
   ],
   "box_overview": {
-    "nation_box": "10719.5万",
-    "show_count_desc": "37.8万",
-    "view_count_desc": "218.3万",
-    "updated_at": "2026-12-19T02:00:37+08:00"
+    "nation_box": "5596.0万",
+    "show_count_desc": "37.2万",
+    "view_count_desc": "110.0万",
+    "updated_at": "2026-12-20T01:30:10+08:00"
   },
   "maoyan_top": [
     {
-      "id": 2499,
+      "id": 2586,
       "platform": "maoyan",
       "movie_id": "1474442",
       "title": "复仇者联盟5",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 10083.35,
-      "box_total_wan": 57400.0,
-      "box_total_desc": "5.74亿",
-      "box_rate": "94.0%",
-      "show_rate": "70.7%",
+      "box_today_wan": 5001.12,
+      "box_total_wan": 73400.0,
+      "box_total_desc": "7.34亿",
+      "box_rate": "89.3%",
+      "show_rate": "69.5%",
       "rank": 1,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "10083.35万",
-        "release_info": "上映4天",
-        "avg_seat_view": "5.4%"
+        "today_box": "5001.12万",
+        "release_info": "上映5天",
+        "avg_seat_view": "2.6%"
       }
     },
     {
-      "id": 2500,
+      "id": 2587,
       "platform": "maoyan",
       "movie_id": "1873759",
       "title": "王俊凯“当·潮汐漫溢”演唱会",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 296.33,
-      "box_total_wan": 5973.3,
-      "box_total_desc": "5973.3万",
-      "box_rate": "2.7%",
+      "box_today_wan": 296.96,
+      "box_total_wan": 6333.1,
+      "box_total_desc": "6333.1万",
+      "box_rate": "5.3%",
       "show_rate": "3.8%",
       "rank": 2,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "296.33万",
-        "release_info": "上映8天",
-        "avg_seat_view": "5.5%"
+        "today_box": "296.96万",
+        "release_info": "上映9天",
+        "avg_seat_view": "5.7%"
       }
     },
     {
-      "id": 2501,
+      "id": 2588,
       "platform": "maoyan",
       "movie_id": "1855083",
       "title": "悲惨世界",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 150.1,
-      "box_total_wan": 5323.2,
-      "box_total_desc": "5323.2万",
-      "box_rate": "1.4%",
-      "show_rate": "4.7%",
+      "box_today_wan": 119.31,
+      "box_total_wan": 5867.7,
+      "box_total_desc": "5867.7万",
+      "box_rate": "2.1%",
+      "show_rate": "5.1%",
       "rank": 3,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "150.10万",
-        "release_info": "上映16天",
-        "avg_seat_view": "2.4%"
+        "today_box": "119.31万",
+        "release_info": "上映17天",
+        "avg_seat_view": "1.7%"
       }
     },
     {
-      "id": 2502,
-      "platform": "maoyan",
-      "movie_id": "1552906",
-      "title": "神探之痕迹",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
-      "rating": 0.0,
-      "rating_count": 0,
-      "box_today_wan": 28.96,
-      "box_total_wan": 81900.0,
-      "box_total_desc": "8.19亿",
-      "box_rate": "0.2%",
-      "show_rate": "2.3%",
-      "rank": 4,
-      "chart_type": "maoyan_boxoffice",
-      "extra": {
-        "today_box": "28.96万",
-        "release_info": "上映80天",
-        "avg_seat_view": "1.0%"
-      }
-    },
-    {
-      "id": 2503,
+      "id": 2589,
       "platform": "maoyan",
       "movie_id": "1594939",
       "title": "魔法秘境",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 24.34,
-      "box_total_wan": 4919.3,
-      "box_total_desc": "4919.3万",
-      "box_rate": "0.2%",
-      "show_rate": "2.0%",
+      "box_today_wan": 26.34,
+      "box_total_wan": 5046.8,
+      "box_total_desc": "5046.8万",
+      "box_rate": "0.4%",
+      "show_rate": "2.2%",
+      "rank": 4,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "26.34万",
+        "release_info": "上映24天",
+        "avg_seat_view": "0.8%"
+      }
+    },
+    {
+      "id": 2590,
+      "platform": "maoyan",
+      "movie_id": "1552906",
+      "title": "神探之痕迹",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 22.73,
+      "box_total_wan": 82100.0,
+      "box_total_desc": "8.21亿",
+      "box_rate": "0.4%",
+      "show_rate": "2.6%",
       "rank": 5,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "24.34万",
-        "release_info": "上映23天",
-        "avg_seat_view": "0.8%"
-      }
-    },
-    {
-      "id": 2504,
-      "platform": "maoyan",
-      "movie_id": "1584189",
-      "title": "偷偷藏不住",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
-      "rating": 0.0,
-      "rating_count": 0,
-      "box_today_wan": 20.45,
-      "box_total_wan": 1394.1,
-      "box_total_desc": "1394.1万",
-      "box_rate": "0.1%",
-      "show_rate": "2.2%",
-      "rank": 6,
-      "chart_type": "maoyan_boxoffice",
-      "extra": {
-        "today_box": "20.45万",
-        "release_info": "上映8天",
-        "avg_seat_view": "0.8%"
-      }
-    },
-    {
-      "id": 2505,
-      "platform": "maoyan",
-      "movie_id": "1503022",
-      "title": "西游记之真假美猴王",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
-      "rating": 0.0,
-      "rating_count": 0,
-      "box_today_wan": 17.01,
-      "box_total_wan": 1777.1,
-      "box_total_desc": "1777.1万",
-      "box_rate": "0.1%",
-      "show_rate": "3.1%",
-      "rank": 7,
-      "chart_type": "maoyan_boxoffice",
-      "extra": {
-        "today_box": "17.01万",
-        "release_info": "上映15天",
-        "avg_seat_view": "0.4%"
-      }
-    },
-    {
-      "id": 2506,
-      "platform": "maoyan",
-      "movie_id": "1586199",
-      "title": "生化危机：爆发夜",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
-      "rating": 0.0,
-      "rating_count": 0,
-      "box_today_wan": 14.04,
-      "box_total_wan": 59000.0,
-      "box_total_desc": "5.90亿",
-      "box_rate": "0.1%",
-      "show_rate": "1.6%",
-      "rank": 8,
-      "chart_type": "maoyan_boxoffice",
-      "extra": {
-        "today_box": "14.04万",
-        "release_info": "上映76天",
-        "avg_seat_view": "0.6%"
-      }
-    },
-    {
-      "id": 2507,
-      "platform": "maoyan",
-      "movie_id": "1589333",
-      "title": "泥面人",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
-      "rating": 0.0,
-      "rating_count": 0,
-      "box_today_wan": 12.44,
-      "box_total_wan": 6381.6,
-      "box_total_desc": "6381.6万",
-      "box_rate": "0.1%",
-      "show_rate": "1.1%",
-      "rank": 9,
-      "chart_type": "maoyan_boxoffice",
-      "extra": {
-        "today_box": "12.44万",
-        "release_info": "上映23天",
+        "today_box": "22.73万",
+        "release_info": "上映81天",
         "avg_seat_view": "0.7%"
       }
     },
     {
-      "id": 2508,
+      "id": 2591,
       "platform": "maoyan",
-      "movie_id": "1604748",
-      "title": "什么意思夫妇",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "movie_id": "1503022",
+      "title": "西游记之真假美猴王",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 0.0,
       "rating_count": 0,
-      "box_today_wan": 6.55,
-      "box_total_wan": 45900.0,
-      "box_total_desc": "4.59亿",
-      "box_rate": "<0.1%",
-      "show_rate": "0.9%",
+      "box_today_wan": 19.61,
+      "box_total_wan": 1908.9,
+      "box_total_desc": "1908.9万",
+      "box_rate": "0.3%",
+      "show_rate": "3.3%",
+      "rank": 6,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "19.61万",
+        "release_info": "上映16天",
+        "avg_seat_view": "0.5%"
+      }
+    },
+    {
+      "id": 2592,
+      "platform": "maoyan",
+      "movie_id": "1738126",
+      "title": "2026-2027赛季德国乒乓球甲级联赛及德国杯赛事",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 12.17,
+      "box_total_wan": 419.1,
+      "box_total_desc": "419.1万",
+      "box_rate": "0.2%",
+      "show_rate": "<0.1%",
+      "rank": 7,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "12.17万",
+        "release_info": "",
+        "avg_seat_view": "18.5%"
+      }
+    },
+    {
+      "id": 2593,
+      "platform": "maoyan",
+      "movie_id": "1584189",
+      "title": "偷偷藏不住",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 10.33,
+      "box_total_wan": 1454.6,
+      "box_total_desc": "1454.6万",
+      "box_rate": "0.1%",
+      "show_rate": "2.3%",
+      "rank": 8,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "10.33万",
+        "release_info": "上映9天",
+        "avg_seat_view": "0.4%"
+      }
+    },
+    {
+      "id": 2594,
+      "platform": "maoyan",
+      "movie_id": "1589333",
+      "title": "泥面人",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 10.27,
+      "box_total_wan": 6426.0,
+      "box_total_desc": "6426.0万",
+      "box_rate": "0.1%",
+      "show_rate": "1.2%",
+      "rank": 9,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "10.27万",
+        "release_info": "上映24天",
+        "avg_seat_view": "0.5%"
+      }
+    },
+    {
+      "id": 2595,
+      "platform": "maoyan",
+      "movie_id": "1586199",
+      "title": "生化危机：爆发夜",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 9.41,
+      "box_total_wan": 59000.0,
+      "box_total_desc": "5.90亿",
+      "box_rate": "0.1%",
+      "show_rate": "1.9%",
       "rank": 10,
       "chart_type": "maoyan_boxoffice",
       "extra": {
-        "today_box": "6.55万",
-        "release_info": "上映80天",
-        "avg_seat_view": "0.6%"
+        "today_box": "9.41万",
+        "release_info": "上映77天",
+        "avg_seat_view": "0.3%"
       }
     }
   ],
   "douban_showing": [
     {
-      "id": 2437,
+      "id": 2524,
       "platform": "douban",
       "movie_id": "36011202",
       "title": "复仇者联盟5",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 5.8,
-      "rating_count": 121327,
+      "rating_count": 155845,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -391,14 +536,14 @@
       }
     },
     {
-      "id": 2438,
+      "id": 2525,
       "platform": "douban",
       "movie_id": "36778103",
       "title": "悲惨世界",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 8.4,
-      "rating_count": 59843,
+      "rating_count": 64560,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -413,14 +558,14 @@
       }
     },
     {
-      "id": 2439,
+      "id": 2526,
       "platform": "douban",
       "movie_id": "37154591",
       "title": "泥面人",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 7.5,
-      "rating_count": 117249,
+      "rating_count": 119725,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -435,14 +580,14 @@
       }
     },
     {
-      "id": 2440,
+      "id": 2527,
       "platform": "douban",
       "movie_id": "35524329",
       "title": "戴高乐之战：淬炼时代",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 7.7,
-      "rating_count": 6684,
+      "rating_count": 6972,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -457,14 +602,14 @@
       }
     },
     {
-      "id": 2441,
+      "id": 2528,
       "platform": "douban",
       "movie_id": "36575404",
       "title": "沧海琴声",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 8.0,
-      "rating_count": 2699,
+      "rating_count": 2822,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -479,14 +624,14 @@
       }
     },
     {
-      "id": 2442,
+      "id": 2529,
       "platform": "douban",
       "movie_id": "36963105",
       "title": "目击者约瑟芬",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 8.3,
-      "rating_count": 12329,
+      "rating_count": 12622,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -501,12 +646,12 @@
       }
     },
     {
-      "id": 2443,
+      "id": 2530,
       "platform": "douban",
-      "movie_id": "39049133",
-      "title": "王俊凯“当·潮汐漫溢”演唱会",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "movie_id": "35496649",
+      "title": "西游记之真假美猴王",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 0.0,
       "rating_count": 0,
       "box_today_wan": 0.0,
@@ -517,18 +662,18 @@
       "rank": 7,
       "chart_type": "movie_showing",
       "extra": {
-        "info": "中国大陆 / 纪录片 音乐 / 王俊凯",
-        "release_date": "12.12",
-        "url": "https://movie.douban.com/subject/39049133/"
+        "info": "中国大陆 / 动画 奇幻 冒险 / 刘炜 / 胡谦 翟巍",
+        "release_date": "12.05",
+        "url": "https://movie.douban.com/subject/35496649/"
       }
     },
     {
-      "id": 2444,
+      "id": 2531,
       "platform": "douban",
-      "movie_id": "35496649",
-      "title": "西游记之真假美猴王",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "movie_id": "39049133",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 0.0,
       "rating_count": 0,
       "box_today_wan": 0.0,
@@ -539,22 +684,22 @@
       "rank": 8,
       "chart_type": "movie_showing",
       "extra": {
-        "info": "中国大陆 / 动画 奇幻 冒险 / 刘炜 / 胡谦 翟巍",
-        "release_date": "12.05",
-        "url": "https://movie.douban.com/subject/35496649/"
+        "info": "中国大陆 / 纪录片 音乐 / 王俊凯",
+        "release_date": "12.12",
+        "url": "https://movie.douban.com/subject/39049133/"
       }
     }
   ],
   "douban_weekly": [
     {
-      "id": 2452,
+      "id": 2539,
       "platform": "douban",
       "movie_id": "37854570",
       "title": "以他人之名",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 8.5,
-      "rating_count": 17488,
+      "rating_count": 21766,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -569,14 +714,14 @@
       }
     },
     {
-      "id": 2453,
+      "id": 2540,
       "platform": "douban",
       "movie_id": "38643086",
       "title": "一切如你所见",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 8.4,
-      "rating_count": 51206,
+      "rating_count": 52237,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -591,14 +736,14 @@
       }
     },
     {
-      "id": 2454,
+      "id": 2541,
       "platform": "douban",
       "movie_id": "37199698",
       "title": "古宅老友记：巴顿庄园鬼上身",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 8.5,
-      "rating_count": 1995,
+      "rating_count": 2112,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -613,14 +758,14 @@
       }
     },
     {
-      "id": 2455,
+      "id": 2542,
       "platform": "douban",
       "movie_id": "37168181",
       "title": "峡湾",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 8.0,
-      "rating_count": 26352,
+      "rating_count": 27144,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -635,14 +780,14 @@
       }
     },
     {
-      "id": 2456,
+      "id": 2543,
       "platform": "douban",
       "movie_id": "38617828",
       "title": "附带伤亡",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 8.4,
-      "rating_count": 4461,
+      "rating_count": 4579,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -657,14 +802,14 @@
       }
     },
     {
-      "id": 2457,
+      "id": 2544,
       "platform": "douban",
       "movie_id": "37154591",
       "title": "泥面人",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 7.5,
-      "rating_count": 117249,
+      "rating_count": 119725,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -679,14 +824,14 @@
       }
     },
     {
-      "id": 2458,
+      "id": 2545,
       "platform": "douban",
       "movie_id": "37296217",
       "title": "错觉而已",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
-      "rating": 7.7,
-      "rating_count": 655,
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
+      "rating": 7.8,
+      "rating_count": 758,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -701,14 +846,14 @@
       }
     },
     {
-      "id": 2459,
+      "id": 2546,
       "platform": "douban",
       "movie_id": "37487816",
       "title": "故土",
-      "snapshot_date": "2026-12-19",
-      "snapshot_ts": "2026-12-19T02:00:56+08:00",
+      "snapshot_date": "2026-12-20",
+      "snapshot_ts": "2026-12-20T01:30:29+08:00",
       "rating": 7.6,
-      "rating_count": 11256,
+      "rating_count": 11551,
       "box_today_wan": 0.0,
       "box_total_wan": 0.0,
       "box_total_desc": "",
@@ -731,15 +876,15 @@
     }
   ],
   "stats": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "raw_counts": {
-      "pending": 34,
+      "pending": 19,
       "approved": 0,
-      "rejected": 29,
-      "curated": 6
+      "rejected": 22,
+      "curated": 13
     },
-    "raw_total": 69,
-    "clusters_total": 5,
+    "raw_total": 54,
+    "clusters_total": 10,
     "runs_today": 1
   }
 }
