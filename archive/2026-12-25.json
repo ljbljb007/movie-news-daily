@@ -1,0 +1,611 @@
+{
+  "version": "1",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T03:28:34+08:00",
+  "edition_url": "https://movie.297281.xyz/archive/2026-12-25.html",
+  "curated_count": 0,
+  "items": [],
+  "box_overview": {
+    "nation_box": "956.1万",
+    "show_count_desc": "31.7万",
+    "view_count_desc": "20.2万",
+    "updated_at": "2026-12-25T03:28:34+08:00"
+  },
+  "maoyan_top": [
+    {
+      "id": 3195,
+      "platform": "maoyan",
+      "movie_id": "1474442",
+      "title": "复仇者联盟5",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 692.41,
+      "box_total_wan": 89200.0,
+      "box_total_desc": "8.92亿",
+      "box_rate": "72.4%",
+      "show_rate": "58.4%",
+      "rank": 1,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "692.41万",
+        "release_info": "上映10天",
+        "avg_seat_view": "0.5%"
+      }
+    },
+    {
+      "id": 3196,
+      "platform": "maoyan",
+      "movie_id": "1873759",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 66.44,
+      "box_total_wan": 6711.6,
+      "box_total_desc": "6711.6万",
+      "box_rate": "6.9%",
+      "show_rate": "4.4%",
+      "rank": 2,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "66.44万",
+        "release_info": "上映14天",
+        "avg_seat_view": "1.2%"
+      }
+    },
+    {
+      "id": 3197,
+      "platform": "maoyan",
+      "movie_id": "1855083",
+      "title": "悲惨世界",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 57.66,
+      "box_total_wan": 6993.1,
+      "box_total_desc": "6993.1万",
+      "box_rate": "6.0%",
+      "show_rate": "8.0%",
+      "rank": 3,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "57.66万",
+        "release_info": "上映22天",
+        "avg_seat_view": "0.5%"
+      }
+    },
+    {
+      "id": 3198,
+      "platform": "maoyan",
+      "movie_id": "1552906",
+      "title": "神探之痕迹",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 29.95,
+      "box_total_wan": 82600.0,
+      "box_total_desc": "8.26亿",
+      "box_rate": "3.1%",
+      "show_rate": "5.3%",
+      "rank": 4,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "29.95万",
+        "release_info": "上映86天",
+        "avg_seat_view": "0.5%"
+      }
+    },
+    {
+      "id": 3199,
+      "platform": "maoyan",
+      "movie_id": "1439045",
+      "title": "明天，会更好",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 15.67,
+      "box_total_wan": 36.0,
+      "box_total_desc": "36.0万",
+      "box_rate": "1.6%",
+      "show_rate": "<0.1%",
+      "rank": 5,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "15.67万",
+        "release_info": "点映",
+        "avg_seat_view": "11.0%"
+      }
+    },
+    {
+      "id": 3200,
+      "platform": "maoyan",
+      "movie_id": "1893808",
+      "title": "五月天 5525 大电影：昨日重现",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 9.92,
+      "box_total_wan": 23.8,
+      "box_total_desc": "23.8万",
+      "box_rate": "1.0%",
+      "show_rate": "<0.1%",
+      "rank": 6,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "9.92万",
+        "release_info": "点映",
+        "avg_seat_view": "77.7%"
+      }
+    },
+    {
+      "id": 3201,
+      "platform": "maoyan",
+      "movie_id": "1586199",
+      "title": "生化危机：爆发夜",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 9.2,
+      "box_total_wan": 59200.0,
+      "box_total_desc": "5.92亿",
+      "box_rate": "0.9%",
+      "show_rate": "3.5%",
+      "rank": 7,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "9.20万",
+        "release_info": "上映82天",
+        "avg_seat_view": "0.2%"
+      }
+    },
+    {
+      "id": 3202,
+      "platform": "maoyan",
+      "movie_id": "1589333",
+      "title": "泥面人",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 7.61,
+      "box_total_wan": 6557.9,
+      "box_total_desc": "6557.9万",
+      "box_rate": "0.7%",
+      "show_rate": "2.3%",
+      "rank": 8,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "7.61万",
+        "release_info": "上映29天",
+        "avg_seat_view": "0.2%"
+      }
+    },
+    {
+      "id": 3203,
+      "platform": "maoyan",
+      "movie_id": "1584189",
+      "title": "偷偷藏不住",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 6.85,
+      "box_total_wan": 1584.5,
+      "box_total_desc": "1584.5万",
+      "box_rate": "0.7%",
+      "show_rate": "3.6%",
+      "rank": 9,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "6.85万",
+        "release_info": "上映14天",
+        "avg_seat_view": "0.1%"
+      }
+    },
+    {
+      "id": 3204,
+      "platform": "maoyan",
+      "movie_id": "1594939",
+      "title": "魔法秘境",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 5.64,
+      "box_total_wan": 5186.2,
+      "box_total_desc": "5186.2万",
+      "box_rate": "0.5%",
+      "show_rate": "1.4%",
+      "rank": 10,
+      "chart_type": "maoyan_boxoffice",
+      "extra": {
+        "today_box": "5.64万",
+        "release_info": "上映29天",
+        "avg_seat_view": "0.3%"
+      }
+    }
+  ],
+  "douban_showing": [
+    {
+      "id": 3133,
+      "platform": "douban",
+      "movie_id": "36011202",
+      "title": "复仇者联盟5",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 5.7,
+      "rating_count": 211088,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 1,
+      "chart_type": "movie_showing",
+      "extra": {
+        "info": "美国 / 动作 科幻 冒险 / 安东尼·罗素 / 小罗伯特·唐尼 克里斯·埃文斯",
+        "release_date": "12.16",
+        "url": "https://movie.douban.com/subject/36011202/"
+      }
+    },
+    {
+      "id": 3134,
+      "platform": "douban",
+      "movie_id": "36778103",
+      "title": "悲惨世界",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 8.4,
+      "rating_count": 77446,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 2,
+      "chart_type": "movie_showing",
+      "extra": {
+        "info": "法国 / 剧情 历史 / 弗雷德·卡瓦耶 / 文森特·林顿 塔哈·拉希姆",
+        "release_date": "12.04",
+        "url": "https://movie.douban.com/subject/36778103/"
+      }
+    },
+    {
+      "id": 3135,
+      "platform": "douban",
+      "movie_id": "36801835",
+      "title": "戴高乐之战：我写下你的名字",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 0.0,
+      "rating_count": 0,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 3,
+      "chart_type": "movie_showing",
+      "extra": {
+        "info": "法国 / 剧情 传记 历史 / 安东·鲍德里 / 西蒙·阿布卡瑞安 尼尔斯·施内德",
+        "release_date": "12.25",
+        "url": "https://movie.douban.com/subject/36801835/"
+      }
+    },
+    {
+      "id": 3136,
+      "platform": "douban",
+      "movie_id": "37154591",
+      "title": "泥面人",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 7.5,
+      "rating_count": 127693,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 4,
+      "chart_type": "movie_showing",
+      "extra": {
+        "info": "美国 / 科幻 惊悚 恐怖 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基",
+        "release_date": "11.27",
+        "url": "https://movie.douban.com/subject/37154591/"
+      }
+    },
+    {
+      "id": 3137,
+      "platform": "douban",
+      "movie_id": "36963105",
+      "title": "目击者约瑟芬",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 8.3,
+      "rating_count": 13757,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 5,
+      "chart_type": "movie_showing",
+      "extra": {
+        "info": "美国 / 剧情 惊悚 犯罪 / 贝丝·德阿拉霍 / 梅森·里夫斯 查宁·塔图姆",
+        "release_date": "12.04",
+        "url": "https://movie.douban.com/subject/36963105/"
+      }
+    },
+    {
+      "id": 3138,
+      "platform": "douban",
+      "movie_id": "35524329",
+      "title": "戴高乐之战：淬炼时代",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 7.7,
+      "rating_count": 8031,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 6,
+      "chart_type": "movie_showing",
+      "extra": {
+        "info": "法国 / 剧情 传记 历史 / 安东·鲍德里 / 西蒙·阿布卡瑞安 西蒙·拉塞尔·比尔",
+        "release_date": "12.11",
+        "url": "https://movie.douban.com/subject/35524329/"
+      }
+    },
+    {
+      "id": 3139,
+      "platform": "douban",
+      "movie_id": "36575404",
+      "title": "沧海琴声",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 8.0,
+      "rating_count": 3298,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 7,
+      "chart_type": "movie_showing",
+      "extra": {
+        "info": "新加坡 西班牙 意大利 / 动画 / 韩蕴光 / 符芳榕 孙政",
+        "release_date": "12.12",
+        "url": "https://movie.douban.com/subject/36575404/"
+      }
+    },
+    {
+      "id": 3140,
+      "platform": "douban",
+      "movie_id": "36618556",
+      "title": "编个丈夫",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 7.4,
+      "rating_count": 13203,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 8,
+      "chart_type": "movie_showing",
+      "extra": {
+        "info": "美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德",
+        "release_date": "12.05",
+        "url": "https://movie.douban.com/subject/36618556/"
+      }
+    }
+  ],
+  "douban_weekly": [
+    {
+      "id": 3148,
+      "platform": "douban",
+      "movie_id": "37854570",
+      "title": "以他人之名",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 8.5,
+      "rating_count": 37519,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 1,
+      "chart_type": "movie_weekly_best",
+      "extra": {
+        "info": "2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯",
+        "release_date": "",
+        "url": "https://movie.douban.com/subject/37854570/"
+      }
+    },
+    {
+      "id": 3149,
+      "platform": "douban",
+      "movie_id": "38643086",
+      "title": "一切如你所见",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 8.4,
+      "rating_count": 55828,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 2,
+      "chart_type": "movie_weekly_best",
+      "extra": {
+        "info": "2026 / 美国 / 纪录片 犯罪 / 内森·菲尔德 兰斯·奥本海姆 / 伊丽莎白·霍姆斯 内森·菲尔德",
+        "release_date": "",
+        "url": "https://movie.douban.com/subject/38643086/"
+      }
+    },
+    {
+      "id": 3150,
+      "platform": "douban",
+      "movie_id": "37199698",
+      "title": "古宅老友记：巴顿庄园鬼上身",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 8.4,
+      "rating_count": 2556,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 3,
+      "chart_type": "movie_weekly_best",
+      "extra": {
+        "info": "2026 / 英国 / 喜剧 奇幻 / 西蒙·海琳德 / 夏洛特·里奇 基尔·史密斯·拜诺",
+        "release_date": "",
+        "url": "https://movie.douban.com/subject/37199698/"
+      }
+    },
+    {
+      "id": 3151,
+      "platform": "douban",
+      "movie_id": "37168181",
+      "title": "峡湾",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 8.0,
+      "rating_count": 30005,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 4,
+      "chart_type": "movie_weekly_best",
+      "extra": {
+        "info": "2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫",
+        "release_date": "",
+        "url": "https://movie.douban.com/subject/37168181/"
+      }
+    },
+    {
+      "id": 3152,
+      "platform": "douban",
+      "movie_id": "38617828",
+      "title": "附带伤亡",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 8.4,
+      "rating_count": 4984,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 5,
+      "chart_type": "movie_weekly_best",
+      "extra": {
+        "info": "2026 / 英国 美国 / 纪录片 / 尤瓦尔·亚伯拉罕 拉谢尔·瑟尔 / 尤瓦尔·亚伯拉罕",
+        "release_date": "",
+        "url": "https://movie.douban.com/subject/38617828/"
+      }
+    },
+    {
+      "id": 3153,
+      "platform": "douban",
+      "movie_id": "37154591",
+      "title": "泥面人",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 7.5,
+      "rating_count": 127693,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 6,
+      "chart_type": "movie_weekly_best",
+      "extra": {
+        "info": "2026 / 美国 / 科幻 惊悚 恐怖 犯罪 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基",
+        "release_date": "",
+        "url": "https://movie.douban.com/subject/37154591/"
+      }
+    },
+    {
+      "id": 3154,
+      "platform": "douban",
+      "movie_id": "37296217",
+      "title": "错觉而已",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 7.8,
+      "rating_count": 1078,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 7,
+      "chart_type": "movie_weekly_best",
+      "extra": {
+        "info": "2026 / 法国 / 剧情 喜剧 / 埃里克·托莱达诺 奥利维埃·纳卡什 / 西蒙·鲍伯利 路易·加瑞尔",
+        "release_date": "",
+        "url": "https://movie.douban.com/subject/37296217/"
+      }
+    },
+    {
+      "id": 3155,
+      "platform": "douban",
+      "movie_id": "37487816",
+      "title": "故土",
+      "snapshot_date": "2026-12-25",
+      "snapshot_ts": "2026-12-25T03:28:34+08:00",
+      "rating": 7.6,
+      "rating_count": 12718,
+      "box_today_wan": 0.0,
+      "box_total_wan": 0.0,
+      "box_total_desc": "",
+      "box_rate": "",
+      "show_rate": "",
+      "rank": 8,
+      "chart_type": "movie_weekly_best",
+      "extra": {
+        "info": "2026 / 波兰 德国 意大利 法国 / 剧情 传记 / 帕维乌·帕夫利科夫斯基 / 桑德拉·惠勒 汉斯·齐施勒",
+        "release_date": "",
+        "url": "https://movie.douban.com/subject/37487816/"
+      }
+    }
+  ],
+  "degraded_sources": [
+    {
+      "source_id": "cn_1905",
+      "source_name": "1905电影网快讯",
+      "error": "Source cn_1905 in cooldown: HTTP 403: Forbidden (cooldown ~179m remaining)"
+    }
+  ],
+  "stats": {
+    "date": "2026-12-25",
+    "raw_counts": {
+      "pending": 58,
+      "approved": 0,
+      "rejected": 0,
+      "curated": 0
+    },
+    "raw_total": 58,
+    "clusters_total": 0,
+    "runs_today": 2
+  }
+}
