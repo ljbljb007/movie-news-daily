@@ -5,5 +5,97 @@
   "feed_url": "https://movie.297281.xyz/feed.json",
   "description": "每日 AI 精编电影行业精选事件，含摘要、要点与多源出处。",
   "language": "zh-CN",
-  "items": []
+  "items": [
+    {
+      "id": "cls_f079dd5880",
+      "url": "https://movie.297281.xyz/archive/2026-12-28.html",
+      "external_url": "https://piaofang.maoyan.com/movie/1474442",
+      "title": "《复仇者联盟5：毁灭日》票房持续领跑，全球突破15亿美元",
+      "summary": "《复仇者联盟5：毁灭日》连续两周末北美夺冠，全球票房突破15亿美元，正冲击北美影史前十；中文渠道显示其累计票房已破10亿元。",
+      "content_text": "《复仇者联盟5：毁灭日》连续两周末北美夺冠，全球票房突破15亿美元，正冲击北美影史前十；中文渠道显示其累计票房已破10亿元。\n- 圣诞周末北美票房1.18亿美元，蝉联周末冠军\n- 全球累计票房超过15亿美元，北美超过6.5亿美元\n- 本周有望超过《泰坦尼克号》进入北美影史票房前十\n- 中文渠道显示累计票房突破10亿元，单日票房占比55.3%，排片占比52.9%\n来源：电影异动雷达 (2026-12-28T02:25:17+08:00) https://piaofang.maoyan.com/movie/1474442\n来源：Variety Film (Sun, 27 Dec 2026 16:26:13 +0000) https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/\n来源：Collider Movies (Sun, 27 Dec 2026 16:15:51 GMT) https://collider.com/avengers-doomsday-box-office-600-million/",
+      "date_published": "2026-12-28T02:25:17+08:00",
+      "tags": [
+        "boxoffice",
+        "S"
+      ]
+    },
+    {
+      "id": "cls_a95d415ab4",
+      "url": "https://movie.297281.xyz/archive/2026-12-28.html",
+      "external_url": "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/",
+      "title": "《Artificial》有限开画单屏票房列2026年第三高，《The Debut》扩映斩获800万美元",
+      "summary": "Luca Guadagnino新作《Artificial》在五家影院有限开画，单屏平均票房9.1万美元，位列2026年限定上映第三高；《The Debut》扩映至1230块屏幕，首周末票房800万美元。",
+      "content_text": "Luca Guadagnino新作《Artificial》在五家影院有限开画，单屏平均票房9.1万美元，位列2026年限定上映第三高；《The Debut》扩映至1230块屏幕，首周末票房800万美元。\n- 《Artificial》五家影院三日票房约45.6万美元，每屏平均9.1万美元\n- 该片为2026年限定上映第三高的单屏平均票房\n- 《The Debut》在1230块屏幕上扩映，首周末票房800万美元\n- 两片均属假日档案独立电影强劲表现\n来源：IndieWire (Sun, 27 Dec 2026 18:09:12 +0000) https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/\n来源：Deadline Film (Sun, 27 Dec 2026 18:09:34 +0000) https://deadline.com/2026/12/indie-film-box-office-strong-with-artificial-the-debut-1237258979/",
+      "date_published": "Sun, 27 Dec 2026 18:09:12 +0000",
+      "tags": [
+        "boxoffice",
+        "B"
+      ]
+    },
+    {
+      "id": "cls_a18d0f2a6f",
+      "url": "https://movie.297281.xyz/archive/2026-12-28.html",
+      "external_url": "https://collider.com/robert-de-niro-focker-in-law-box-office-120-million/",
+      "title": "《见岳父岳母》新作全球票房突破1.2亿美元",
+      "summary": "罗伯特·德尼罗主演的《见岳父岳母》系列第四部《Focker In-Law》全球票房约1.2亿美元，成为该系列票房最低的一部，即将于12月29日上线PVOD。",
+      "content_text": "罗伯特·德尼罗主演的《见岳父岳母》系列第四部《Focker In-Law》全球票房约1.2亿美元，成为该系列票房最低的一部，即将于12月29日上线PVOD。\n- 影片成本9000万美元，目前全球票房约1.2亿美元\n- 为该系列票房最低的一部，烂番茄新鲜度仅36%\n- 本周院线从约3400家降至1191家，12月29日将上线PVOD\n- 艾莉安娜·格兰德加盟该片\n来源：Collider Movies (Sun, 27 Dec 2026 17:00:12 GMT) https://collider.com/robert-de-niro-focker-in-law-box-office-120-million/",
+      "date_published": "Sun, 27 Dec 2026 17:00:12 GMT",
+      "tags": [
+        "boxoffice",
+        "B"
+      ]
+    },
+    {
+      "id": "cls_fbd7a299c2",
+      "url": "https://movie.297281.xyz/archive/2026-12-28.html",
+      "external_url": "https://collider.com/dune-part-three-box-office-150-million/",
+      "title": "《沙丘3》票房突破1.5亿美元大关",
+      "summary": "《沙丘3》本周末北美再添3800万美元，累计票房突破1.5亿美元，烂番茄评分77%，为该系列最低分。",
+      "content_text": "《沙丘3》本周末北美再添3800万美元，累计票房突破1.5亿美元，烂番茄评分77%，为该系列最低分。\n- 影片首周末北美7800万美元，全球约1.8亿美元\n- 本周末加映3800万美元，北美累计超过1.5亿美元\n- 烂番茄评分77%，低于前两部的83%和92%\n- 导演表示不愿与《复仇者联盟5：毁灭日》同期开画\n来源：Collider Movies (Sun, 27 Dec 2026 16:55:13 GMT) https://collider.com/dune-part-three-box-office-150-million/",
+      "date_published": "Sun, 27 Dec 2026 16:55:13 GMT",
+      "tags": [
+        "boxoffice",
+        "B"
+      ]
+    },
+    {
+      "id": "cls_54b4807563",
+      "url": "https://movie.297281.xyz/archive/2026-12-28.html",
+      "external_url": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
+      "title": "《Werwulf》圣诞档首周末开画2000万美元",
+      "summary": "Focus Features将罗伯特·艾格斯执导的硬R级恐怖片《Werwulf》安排在圣诞档，首周末取得2000万美元开画成绩。",
+      "content_text": "Focus Features将罗伯特·艾格斯执导的硬R级恐怖片《Werwulf》安排在圣诞档，首周末取得2000万美元开画成绩。\n- 影片首周末票房约2000万美元\n- 采用与2024年《诺斯费拉图》相同的圣诞档反编程策略\n- 进一步确立艾格斯在圣诞档反编程领域的地位\n来源：IndieWire (Sun, 27 Dec 2026 17:44:13 +0000) https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
+      "date_published": "Sun, 27 Dec 2026 17:44:13 +0000",
+      "tags": [
+        "boxoffice",
+        "B"
+      ]
+    },
+    {
+      "id": "cls_88daeaf9d3",
+      "url": "https://movie.297281.xyz/archive/2026-12-28.html",
+      "external_url": "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+      "title": "罗伯特·艾格斯解析《Werwulf》近乎黑白的视觉实验",
+      "summary": "罗伯特·艾格斯透露，《Werwulf》虽以彩色拍摄，但通过类似早期正色电影的调色工艺，呈现近乎黑白的画面效果。",
+      "content_text": "罗伯特·艾格斯透露，《Werwulf》虽以彩色拍摄，但通过类似早期正色电影的调色工艺，呈现近乎黑白的画面效果。\n- 影片以彩色拍摄，后期印制并调色如早期正色电影\n- 艾格斯在播客中解释了该视觉实验的缘由\n- Focus Features将该硬R级恐怖片安排在圣诞档\n来源：IndieWire (Sat, 26 Dec 2026 18:21:48 +0000) https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+      "date_published": "Sat, 26 Dec 2026 18:21:48 +0000",
+      "tags": [
+        "review",
+        "C"
+      ]
+    },
+    {
+      "id": "cls_2e2de08cdc",
+      "url": "https://movie.297281.xyz/archive/2026-12-28.html",
+      "external_url": "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
+      "title": "罗伯特·艾格斯称《圣诞颂歌》因他人先行而搁置",
+      "summary": "罗伯特·艾格斯透露，他与威廉·达福筹备的《圣诞颂歌》改编已被搁置，原因是提·韦斯特与约翰尼·德普的相关项目先一步推出。",
+      "content_text": "罗伯特·艾格斯透露，他与威廉·达福筹备的《圣诞颂歌》改编已被搁置，原因是提·韦斯特与约翰尼·德普的相关项目先一步推出。\n- 该片原计划由威廉·达福扮演斯克鲁奇\n- 艾格斯透露圣诞档期虽定但最终未能成行\n- 搁置原因是他人已率先推出类似题材作品\n来源：Deadline Film (Sun, 27 Dec 2026 04:30:52 +0000) https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
+      "date_published": "Sun, 27 Dec 2026 04:30:52 +0000",
+      "tags": [
+        "industry",
+        "C"
+      ]
+    }
+  ]
 }
