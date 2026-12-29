@@ -5,5 +5,149 @@
   "feed_url": "https://movie.297281.xyz/feed.json",
   "description": "每日 AI 精编电影行业精选事件，含摘要、要点与多源出处。",
   "language": "zh-CN",
-  "items": []
+  "items": [
+    {
+      "id": "cls_b0e331edd3",
+      "url": "https://movie.297281.xyz/archive/2026-12-30.html",
+      "external_url": "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/",
+      "title": "《蜘蛛侠：全新一天》加长版登陆Netflix流媒体",
+      "summary": "《蜘蛛侠：全新一天》在创下全球25.4亿美元票房纪录后，于12月29日在Netflix上线加长版。",
+      "content_text": "《蜘蛛侠：全新一天》在创下全球25.4亿美元票房纪录后，于12月29日在Netflix上线加长版。\n- 全球票房25.4亿美元，历史第三高\n- 北美票房9.68亿美元，超越《星球大战：原力觉醒》\n- Netflix独家流媒体首播\n来源：Variety Film (Tue, 29 Dec 2026 14:16:32 +0000) https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/",
+      "date_published": "Tue, 29 Dec 2026 14:16:32 +0000",
+      "tags": [
+        "release",
+        "A"
+      ]
+    },
+    {
+      "id": "cls_a7680c341a",
+      "url": "https://movie.297281.xyz/archive/2026-12-30.html",
+      "external_url": "https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/",
+      "title": "美国国会传唤AI巨头听证，好莱坞关注安全监管影响",
+      "summary": "新一届民主党主导的国会将传唤达里奥·阿莫代伊、埃隆·马斯克、扎克伯格、奥特曼、皮查伊等AI领袖作证，探讨AI安全对好莱坞的影响。",
+      "content_text": "新一届民主党主导的国会将传唤达里奥·阿莫代伊、埃隆·马斯克、扎克伯格、奥特曼、皮查伊等AI领袖作证，探讨AI安全对好莱坞的影响。\n- 五大AI公司掌门人将出席听证会\n- 聚焦AI安全监管\n- 好莱坞关注对版权、制作流程的影响\n来源：IndieWire (Tue, 29 Dec 2026 20:30:00 +0000) https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/",
+      "date_published": "Tue, 29 Dec 2026 20:30:00 +0000",
+      "tags": [
+        "signal",
+        "A"
+      ]
+    },
+    {
+      "id": "cls_2bfe2ace4f",
+      "url": "https://movie.297281.xyz/archive/2026-12-30.html",
+      "external_url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/",
+      "title": "《复仇者联盟5：毁灭日》导演评论音轨将在影院上线",
+      "summary": "罗素兄弟为《复仇者联盟5：毁灭日》录制导演评论，观众可通过TheaterEars应用在影院同步收听，这是漫威影业首次在影院上映期间提供导演评论。",
+      "content_text": "罗素兄弟为《复仇者联盟5：毁灭日》录制导演评论，观众可通过TheaterEars应用在影院同步收听，这是漫威影业首次在影院上映期间提供导演评论。\n- 罗素兄弟录制评论音轨\n- 通过TheaterEars应用在影院同步播放\n- 免费含广告，或订阅无广告\n- 漫威影业首次在影院窗口期提供导演评论\n来源：The Hollywood Reporter (Tue, 29 Dec 2026 19:00:00 +0000) https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/",
+      "date_published": "Tue, 29 Dec 2026 19:00:00 +0000",
+      "tags": [
+        "industry",
+        "B"
+      ]
+    },
+    {
+      "id": "cls_96564c5f7d",
+      "url": "https://movie.297281.xyz/archive/2026-12-30.html",
+      "external_url": "https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/",
+      "title": "《哈利·波特》剧集首播打破HBO Max收视纪录",
+      "summary": "《哈利·波特与魔法石》圣诞首播吸引4680万跨平台观众，远超《龙之家族》开播表现。",
+      "content_text": "《哈利·波特与魔法石》圣诞首播吸引4680万跨平台观众，远超《龙之家族》开播表现。\n- 首播跨平台观众4680万\n- 大幅领先HBO Max其他剧集首播纪录\n- 后续能否保持热度存疑\n来源：IndieWire (Tue, 29 Dec 2026 20:27:40 +0000) https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/",
+      "date_published": "Tue, 29 Dec 2026 20:27:40 +0000",
+      "tags": [
+        "signal",
+        "B"
+      ]
+    },
+    {
+      "id": "cls_19b601ba4b",
+      "url": "https://movie.297281.xyz/archive/2026-12-30.html",
+      "external_url": "https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534/",
+      "title": "参议员亚当·希夫引用《公主新娘》推动联邦影视税收激励",
+      "summary": "加州参议员亚当·希夫引用《公主新娘》台词，强调将继续推动联邦电影电视税收激励法案。",
+      "content_text": "加州参议员亚当·希夫引用《公主新娘》台词，强调将继续推动联邦电影电视税收激励法案。\n- 希夫利用《公主新娘》名句表达决心\n- 联邦影视税收激励法案进展受关注\n- 好莱坞游说团体支持该激励措施\n来源：Deadline Film (Tue, 29 Dec 2026 10:54:34 +0000) https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534/",
+      "date_published": "Tue, 29 Dec 2026 10:54:34 +0000",
+      "tags": [
+        "news",
+        "B"
+      ]
+    },
+    {
+      "id": "cls_28f1e856b2",
+      "url": "https://movie.297281.xyz/archive/2026-12-30.html",
+      "external_url": "https://piaofang.maoyan.com/movie/1474442",
+      "title": "《复仇者联盟5：毁灭日》中国单日票房138.49万，累计10.21亿",
+      "summary": "截至12月30日，《复仇者联盟5：毁灭日》中国内地单日票房138.49万元，累计票房10.21亿元，排片占比51.3%。",
+      "content_text": "截至12月30日，《复仇者联盟5：毁灭日》中国内地单日票房138.49万元，累计票房10.21亿元，排片占比51.3%。\n- 单日票房138.49万\n- 累计票房10.21亿\n- 排片占比51.3%，票房占比41.5%\n- 12月16日上映，由罗素兄弟执导\n来源：猫眼实时票房大盘 (2026-12-30T04:41:02+08:00) https://piaofang.maoyan.com/movie/1474442",
+      "date_published": "2026-12-30T04:41:02+08:00",
+      "tags": [
+        "boxoffice",
+        "B"
+      ]
+    },
+    {
+      "id": "cls_6de733cd32",
+      "url": "https://movie.297281.xyz/archive/2026-12-30.html",
+      "external_url": "https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/",
+      "title": "RECLab大奖揭晓：《糖之母》《淡季》《联合》等西班牙新片获关注",
+      "summary": "西班牙RECLab首映测试颁奖，《糖之母》《淡季》《联合》等影片获大奖，成为2027年电影节重点关注对象。",
+      "content_text": "西班牙RECLab首映测试颁奖，《糖之母》《淡季》《联合》等影片获大奖，成为2027年电影节重点关注对象。\n- 《糖之母》等四部影片获主要奖项\n- RECLab是西班牙重要的后期制作电影展示平台\n- 入围影片多为艺术院线片\n来源：Variety Film (Tue, 29 Dec 2026 13:03:28 +0000) https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/",
+      "date_published": "Tue, 29 Dec 2026 13:03:28 +0000",
+      "tags": [
+        "awards",
+        "C"
+      ]
+    },
+    {
+      "id": "cls_10ab202fbc",
+      "url": "https://movie.297281.xyz/archive/2026-12-30.html",
+      "external_url": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/",
+      "title": "哈姆·阿巴斯与索菲亚·阿西尔重聚加沙背景科幻短片《鸟之歌》",
+      "summary": "《继承之战》主演哈姆·阿巴斯与《月光骑士》演员索菲亚·阿西尔再度合作，出演纳曼·阿扎里执导的科幻短片《鸟之歌》，背景设定在2048年的加沙。",
+      "content_text": "《继承之战》主演哈姆·阿巴斯与《月光骑士》演员索菲亚·阿西尔再度合作，出演纳曼·阿扎里执导的科幻短片《鸟之歌》，背景设定在2048年的加沙。\n- 两位演员继《巴勒斯坦36》后再度合作\n- 短片设定在2048年加沙，科幻题材\n- 由英国黎巴嫩裔导演纳曼·阿扎里执导\n来源：Variety Film (Tue, 29 Dec 2026 11:11:49 +0000) https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/",
+      "date_published": "Tue, 29 Dec 2026 11:11:49 +0000",
+      "tags": [
+        "industry",
+        "C"
+      ]
+    },
+    {
+      "id": "cls_3ef92915ed",
+      "url": "https://movie.297281.xyz/archive/2026-12-30.html",
+      "external_url": "https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/",
+      "title": "迈克尔·西罗与坦尼森·克劳加盟科幻动作片《蓝蝇》",
+      "summary": "《蓝蝇》主演阵容扩充，拉塞尔·克劳之子坦尼森·克劳与迈克尔·西罗加入，与普丽杨卡·乔普拉共同出演。",
+      "content_text": "《蓝蝇》主演阵容扩充，拉塞尔·克劳之子坦尼森·克劳与迈克尔·西罗加入，与普丽杨卡·乔普拉共同出演。\n- 坦尼森·克劳是拉塞尔·克劳之子\n- 迈克尔·西罗曾出演《贝基的愤怒》\n- 影片由拉塞尔·克劳和普丽杨卡·乔普拉领衔\n来源：Variety Film (Tue, 29 Dec 2026 12:39:58 +0000) https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/",
+      "date_published": "Tue, 29 Dec 2026 12:39:58 +0000",
+      "tags": [
+        "industry",
+        "C"
+      ]
+    },
+    {
+      "id": "cls_a703243500",
+      "url": "https://movie.297281.xyz/archive/2026-12-30.html",
+      "external_url": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/",
+      "title": "Netflix奥斯卡种子片《黑球》将加入标准收藏",
+      "summary": "讲述三代同性恋男子与费德里科·加西亚·洛尔卡关联的影片《黑球》将于2027年发行蓝光和4K版本，加入标准收藏系列。",
+      "content_text": "讲述三代同性恋男子与费德里科·加西亚·洛尔卡关联的影片《黑球》将于2027年发行蓝光和4K版本，加入标准收藏系列。\n- 影片入围奥斯卡角逐\n- 将发行蓝光和4K版本\n- 标准收藏系列收录\n来源：The Hollywood Reporter (Mon, 28 Dec 2026 20:36:06 +0000) https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/",
+      "date_published": "Mon, 28 Dec 2026 20:36:06 +0000",
+      "tags": [
+        "industry",
+        "C"
+      ]
+    },
+    {
+      "id": "cls_b264c82f52",
+      "url": "https://movie.297281.xyz/archive/2026-12-30.html",
+      "external_url": "https://www.indiewire.com/features/interviews/artificial-accurate-legal-vetting-research-openai-1235239660/",
+      "title": "电影《人工》如何还原OpenAI崛起：深度调研与法律审查幕后",
+      "summary": "导演卢卡·瓜达尼诺配合亚马逊律师限制，采访匿名OpenAI内部人士，力求精准还原对话、场景甚至奥特曼的沙发。",
+      "content_text": "导演卢卡·瓜达尼诺配合亚马逊律师限制，采访匿名OpenAI内部人士，力求精准还原对话、场景甚至奥特曼的沙发。\n- 导演接受法律团队限制\n- 采访匿名OpenAI内部人士获取细节\n- 力求还原真实对话、面部、空间细节\n来源：IndieWire (Tue, 29 Dec 2026 18:30:00 +0000) https://www.indiewire.com/features/interviews/artificial-accurate-legal-vetting-research-openai-1235239660/",
+      "date_published": "Tue, 29 Dec 2026 18:30:00 +0000",
+      "tags": [
+        "review",
+        "C"
+      ]
+    }
+  ]
 }
