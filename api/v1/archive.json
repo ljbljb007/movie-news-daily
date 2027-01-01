@@ -1,8 +1,13 @@
 {
   "version": "1",
-  "latest_date": "2027-01-01",
-  "generated_at": "2027-01-01T04:34:30+08:00",
+  "latest_date": "2027-01-02",
+  "generated_at": "2027-01-02T04:52:44+08:00",
   "editions": [
+    {
+      "date": "2027-01-02",
+      "url": "https://movie.297281.xyz/archive/2027-01-02.html",
+      "api_url": "https://movie.297281.xyz/api/v1/date/2027-01-02.json"
+    },
     {
       "date": "2027-01-01",
       "url": "https://movie.297281.xyz/archive/2027-01-01.html",
